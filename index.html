@@ -1,0 +1,3104 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GOHRA ACADEMY | Microsoft Dynamics 365 Training – Learn. Practice. Grow.</title>
+  <meta name="description" content="Gohra Academy, an educational initiative by Gohra Technologies, offers practical, industry-oriented Microsoft Dynamics 365 Finance & Operations Technical and Functional online training." />
+  <meta name="keywords" content="Gohra Academy, Gohra Technologies, Microsoft Dynamics 365 training, D365 Finance and Operations, D365 F&O Technical Training, D365 F&O Functional Training, X++ Programming, Chain of Command" />
+  <meta name="author" content="Gohra Academy – Gohra Technologies" />
+  <meta name="theme-color" content="#0A192F" />
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="GOHRA ACADEMY | Build Your Career in Microsoft Dynamics 365" />
+  <meta property="og:description" content="Master Microsoft Dynamics 365 Finance & Operations with practical, industry-oriented technical and functional training. Learn. Practice. Grow." />
+  <meta property="og:site_name" content="GOHRA ACADEMY" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/gohra-logo.png" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <style>
+/* ==========================================================================
+   GOHRA ACADEMY – Design System & Responsive Stylesheet
+   Colors: Corporate Navy Blue, Crisp White, Brand Orange
+   ========================================================================== */
+
+:root {
+  /* Brand Palette */
+  --navy-950: #060f1e;
+  --navy-900: #0a192f;
+  --navy-800: #0f2744;
+  --navy-700: #16355b;
+  --navy-600: #1e4675;
+  --navy-100: #e8eff7;
+  --navy-50: #f3f7fb;
+
+  --orange-600: #d94e0a;
+  --orange-500: #ea580c;
+  --orange-400: #f97316;
+  --orange-100: #ffedd5;
+  --orange-50: #fff7ed;
+
+  /* Neutrals */
+  --white: #ffffff;
+  --slate-50: #f8fafc;
+  --slate-100: #f1f5f9;
+  --slate-200: #e2e8f0;
+  --slate-300: #cbd5e1;
+  --slate-500: #64748b;
+  --slate-600: #475569;
+  --slate-700: #334155;
+  --slate-800: #1e293b;
+  --slate-900: #0f172a;
+
+  /* Typography */
+  --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Radii & Shadows */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  --shadow-sm: 0 1px 3px rgba(10, 25, 47, 0.06), 0 1px 2px rgba(10, 25, 47, 0.04);
+  --shadow-md: 0 10px 25px -5px rgba(10, 25, 47, 0.08), 0 4px 10px -4px rgba(10, 25, 47, 0.05);
+  --shadow-lg: 0 20px 45px -12px rgba(10, 25, 47, 0.14);
+  --shadow-orange: 0 10px 24px -6px rgba(234, 88, 12, 0.4);
+
+  --transition-fast: 180ms cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-base: 280ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Reset & Base */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--slate-800);
+  background-color: var(--white);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin: 0;
+  font-family: var(--font-display);
+  line-height: 1.2;
+  color: var(--navy-900);
+}
+
+p {
+  margin: 0;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--orange-400);
+  outline-offset: 2px;
+}
+
+/* Skip Link */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 16px;
+  z-index: 9999;
+  background: var(--orange-500);
+  color: var(--white);
+  padding: 10px 16px;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  transition: top var(--transition-fast);
+}
+
+.skip-link:focus {
+  top: 16px;
+}
+
+/* Layout Container */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: 24px;
+}
+
+.section {
+  padding-block: 88px;
+}
+
+.section-light {
+  background-color: var(--slate-50);
+}
+
+.section-white {
+  background-color: var(--white);
+}
+
+.section-navy {
+  background: linear-gradient(155deg, var(--navy-950) 0%, var(--navy-900) 55%, var(--navy-800) 100%);
+  color: var(--white);
+}
+
+/* Section Headers */
+.section-header {
+  max-width: 720px;
+  margin-inline: auto;
+  text-align: center;
+  margin-bottom: 52px;
+}
+
+.section-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: var(--radius-full);
+  background: var(--orange-50);
+  color: var(--orange-600);
+  border: 1px solid var(--orange-100);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.section-eyebrow-light {
+  background: rgba(249, 115, 22, 0.16);
+  color: #fdba74;
+  border-color: rgba(249, 115, 22, 0.35);
+}
+
+.section-title {
+  font-size: clamp(1.85rem, 3vw, 2.5rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: 16px;
+}
+
+.section-header-dark .section-title {
+  color: var(--white);
+}
+
+.section-description {
+  font-size: 1.0625rem;
+  color: var(--slate-600);
+}
+
+.section-header-dark .section-description {
+  color: var(--slate-300);
+}
+
+/* ==========================================================================
+   Reusable Button Components
+   ========================================================================== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 13px 24px;
+  border-radius: var(--radius-md);
+  font-family: var(--font-display);
+  font-size: 0.96875rem;
+  font-weight: 700;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: transform var(--transition-fast), background-color var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast), color var(--transition-fast);
+  text-align: center;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.btn-sm {
+  padding: 9px 18px;
+  font-size: 0.875rem;
+}
+
+.btn-lg {
+  padding: 15px 30px;
+  font-size: 1rem;
+}
+
+.btn-block {
+  width: 100%;
+}
+
+.btn-primary {
+  background-color: var(--orange-500);
+  color: var(--white);
+  box-shadow: var(--shadow-orange);
+}
+
+.btn-primary:hover {
+  background-color: var(--orange-600);
+  box-shadow: 0 14px 28px -6px rgba(234, 88, 12, 0.48);
+}
+
+.btn-navy {
+  background-color: var(--navy-900);
+  color: var(--white);
+  box-shadow: var(--shadow-md);
+}
+
+.btn-navy:hover {
+  background-color: var(--navy-700);
+}
+
+.btn-outline-navy {
+  background-color: transparent;
+  color: var(--navy-900);
+  border-color: var(--navy-900);
+}
+
+.btn-outline-navy:hover {
+  background-color: var(--navy-900);
+  color: var(--white);
+}
+
+.btn-white {
+  background-color: var(--white);
+  color: var(--navy-900);
+}
+
+.btn-white:hover {
+  background-color: var(--orange-50);
+  color: var(--orange-600);
+}
+
+.btn-white-outline {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: var(--white);
+  border-color: rgba(255, 255, 255, 0.38);
+  backdrop-filter: blur(8px);
+}
+
+.btn-white-outline:hover {
+  background-color: var(--white);
+  color: var(--navy-900);
+  border-color: var(--white);
+}
+
+/* ==========================================================================
+   Top Utility Bar & Sticky Header
+   ========================================================================== */
+.top-bar {
+  background-color: var(--navy-950);
+  color: var(--slate-300);
+  font-size: 0.8125rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.top-bar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 38px;
+}
+
+.top-bar-left,
+.top-bar-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.top-bar-pill {
+  background: rgba(249, 115, 22, 0.18);
+  color: #fdba74;
+  padding: 2px 10px;
+  border-radius: var(--radius-full);
+  font-weight: 600;
+  font-size: 0.75rem;
+}
+
+.top-bar-tagline {
+  color: var(--white);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.top-bar-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: color var(--transition-fast);
+}
+
+.top-bar-link:hover {
+  color: var(--orange-400);
+}
+
+.top-bar-divider {
+  color: rgba(255, 255, 255, 0.2);
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--slate-200);
+  transition: box-shadow var(--transition-base);
+}
+
+.site-header.is-scrolled {
+  box-shadow: var(--shadow-md);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  min-height: 76px;
+}
+
+.brand-lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  flex-shrink: 0;
+}
+
+.brand-logo {
+  height: 38px;
+  width: auto;
+  object-fit: contain;
+}
+
+.brand-separator {
+  width: 1px;
+  height: 30px;
+  background-color: var(--slate-300);
+}
+
+.brand-text-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.brand-academy-name {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: var(--navy-900);
+  line-height: 1.1;
+}
+
+.brand-academy-sub {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--orange-500);
+  letter-spacing: 0.03em;
+}
+
+.desktop-nav .nav-list {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav-link {
+  position: relative;
+  font-size: 0.925rem;
+  font-weight: 600;
+  color: var(--slate-700);
+  padding-block: 6px;
+  transition: color var(--transition-fast);
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background-color: var(--orange-500);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform var(--transition-fast);
+}
+
+.nav-link:hover,
+.nav-link.is-active {
+  color: var(--navy-900);
+}
+
+.nav-link:hover::after,
+.nav-link.is-active::after {
+  transform: scaleX(1);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Mobile Menu Button */
+.mobile-menu-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 42px;
+  height: 42px;
+  padding: 8px;
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-sm);
+  background: var(--white);
+  cursor: pointer;
+}
+
+.hamburger-line {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: var(--navy-900);
+  border-radius: 2px;
+  transition: transform var(--transition-fast), opacity var(--transition-fast);
+}
+
+.mobile-menu-toggle[aria-expanded="true"] .hamburger-line:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.mobile-menu-toggle[aria-expanded="true"] .hamburger-line:nth-child(2) {
+  opacity: 0;
+}
+
+.mobile-menu-toggle[aria-expanded="true"] .hamburger-line:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+.mobile-nav-drawer {
+  background-color: var(--white);
+  border-top: 1px solid var(--slate-200);
+  box-shadow: var(--shadow-lg);
+}
+
+.mobile-nav-inner {
+  padding-block: 20px 24px;
+}
+
+.mobile-nav-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 18px;
+}
+
+.mobile-nav-link {
+  display: block;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  color: var(--navy-900);
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.mobile-nav-link:hover {
+  background-color: var(--orange-50);
+  color: var(--orange-600);
+}
+
+.mobile-nav-actions {
+  display: grid;
+  gap: 10px;
+}
+
+/* ==========================================================================
+   Hero Section
+   ========================================================================== */
+.hero-section {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, var(--navy-950) 0%, var(--navy-900) 52%, var(--navy-800) 100%);
+  color: var(--white);
+  padding-block: 84px 96px;
+}
+
+.hero-bg-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(circle at 60% 40%, black 35%, transparent 85%);
+  pointer-events: none;
+}
+
+.hero-glow {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  pointer-events: none;
+}
+
+.hero-glow-orange {
+  width: 380px;
+  height: 380px;
+  background: rgba(249, 115, 22, 0.22);
+  top: -120px;
+  right: -60px;
+}
+
+.hero-glow-blue {
+  width: 420px;
+  height: 420px;
+  background: rgba(56, 189, 248, 0.14);
+  bottom: -160px;
+  left: -100px;
+}
+
+.hero-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.hero-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: var(--radius-full);
+  background: rgba(255, 255, 255, 0.09);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: var(--slate-100);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.pulse-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--orange-400);
+  box-shadow: 0 0 0 4px rgba(249, 115, 22, 0.25);
+}
+
+.hero-tagline-chip {
+  padding: 6px 14px;
+  border-radius: var(--radius-full);
+  background: rgba(234, 88, 12, 0.18);
+  border: 1px solid rgba(249, 115, 22, 0.45);
+  color: #fdba74;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.hero-title {
+  color: var(--white);
+  font-size: clamp(2.25rem, 4.3vw, 3.5rem);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.12;
+  margin-bottom: 20px;
+}
+
+.text-accent-orange {
+  color: var(--orange-400);
+}
+
+.hero-subtitle {
+  font-size: clamp(1.05rem, 1.5vw, 1.2rem);
+  color: var(--slate-300);
+  max-width: 600px;
+  margin-bottom: 32px;
+}
+
+.hero-cta-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 36px;
+}
+
+.hero-trust-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px 26px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.trust-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--slate-200);
+}
+
+.trust-item svg {
+  color: var(--orange-400);
+  flex-shrink: 0;
+}
+
+/* Hero Visual Console Card */
+.academy-console-card {
+  background: rgba(15, 39, 68, 0.88);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: var(--radius-xl);
+  box-shadow: 0 28px 60px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(14px);
+  overflow: hidden;
+}
+
+.console-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 20px;
+  background: rgba(6, 15, 30, 0.65);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.console-dots {
+  display: flex;
+  gap: 6px;
+}
+
+.console-dots span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.console-dots span:first-child {
+  background: #f97316;
+}
+
+.console-title {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--slate-300);
+}
+
+.console-status {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #4ade80;
+  background: rgba(74, 222, 128, 0.12);
+  padding: 3px 9px;
+  border-radius: var(--radius-full);
+}
+
+.console-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 12px 20px 0;
+  gap: 10px;
+}
+
+.console-tab {
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--slate-300);
+  font-weight: 700;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.console-tab:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--white);
+}
+
+.console-tab.is-active {
+  background: var(--orange-500);
+  border-color: var(--orange-500);
+  color: var(--white);
+}
+
+.console-body {
+  padding: 22px 20px;
+}
+
+.panel-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #fdba74;
+  background: rgba(249, 115, 22, 0.16);
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  margin-bottom: 10px;
+}
+
+.panel-badge-navy {
+  color: #93c5fd;
+  background: rgba(59, 130, 246, 0.2);
+}
+
+.panel-heading {
+  color: var(--white);
+  font-size: 1.25rem;
+  font-weight: 800;
+  margin-bottom: 16px;
+}
+
+.panel-modules {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.panel-modules li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 0.875rem;
+  color: var(--slate-100);
+  font-weight: 500;
+}
+
+.mod-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--orange-400);
+  flex-shrink: 0;
+}
+
+.panel-footer {
+  padding-top: 6px;
+}
+
+.panel-link {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--orange-400);
+  transition: color var(--transition-fast);
+}
+
+.panel-link:hover {
+  color: #fdba74;
+}
+
+.console-bottom-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 14px 20px;
+  background: rgba(6, 15, 30, 0.72);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 0.8rem;
+  color: var(--slate-300);
+}
+
+.console-bottom-bar strong {
+  color: var(--white);
+}
+
+.bar-action {
+  color: var(--orange-400);
+  font-weight: 700;
+}
+
+/* ==========================================================================
+   Training Programs Section
+   ========================================================================== */
+.courses-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
+  align-items: stretch;
+}
+
+.course-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--white);
+  border: 1px solid var(--slate-200);
+  border-top: 4px solid var(--orange-500);
+  border-radius: var(--radius-lg);
+  padding: 34px;
+  box-shadow: var(--shadow-md);
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.course-card-functional {
+  border-top-color: var(--navy-900);
+}
+
+.course-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+}
+
+.course-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.course-icon-box {
+  width: 54px;
+  height: 54px;
+  border-radius: var(--radius-md);
+  background: var(--orange-50);
+  color: var(--orange-500);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--orange-100);
+}
+
+.course-icon-navy {
+  background: var(--navy-50);
+  color: var(--navy-900);
+  border-color: var(--navy-100);
+}
+
+.course-meta-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 12px;
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.badge-orange {
+  background: var(--orange-500);
+  color: var(--white);
+}
+
+.badge-orange-soft {
+  background: var(--orange-50);
+  color: var(--orange-600);
+  border: 1px solid var(--orange-100);
+}
+
+.badge-navy {
+  background: var(--navy-900);
+  color: var(--white);
+}
+
+.badge-navy-soft {
+  background: var(--navy-50);
+  color: var(--navy-800);
+  border: 1px solid var(--navy-100);
+}
+
+.course-title {
+  font-size: 1.45rem;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.course-summary {
+  color: var(--slate-600);
+  font-size: 0.96875rem;
+  margin-bottom: 24px;
+}
+
+.course-curriculum-box {
+  background: var(--slate-50);
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-md);
+  padding: 22px;
+  margin-bottom: 26px;
+  flex: 1;
+}
+
+.curriculum-heading {
+  font-size: 0.8125rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--navy-700);
+  margin-bottom: 16px;
+}
+
+.curriculum-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 16px;
+}
+
+.curriculum-list-functional {
+  grid-template-columns: 1fr;
+}
+
+.curriculum-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--slate-800);
+}
+
+.check-icon {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--orange-100);
+  color: var(--orange-600);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.course-card-functional .check-icon {
+  background: var(--navy-100);
+  color: var(--navy-800);
+}
+
+.course-card-footer {
+  margin-top: auto;
+}
+
+/* ==========================================================================
+   Why Choose Gohra Academy Section
+   ========================================================================== */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.feature-card {
+  background: var(--white);
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-base), border-color var(--transition-base), box-shadow var(--transition-base);
+}
+
+.feature-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--orange-400);
+  box-shadow: var(--shadow-md);
+}
+
+.feature-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  background: var(--navy-900);
+  color: var(--orange-400);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.feature-card:hover .feature-icon {
+  background: var(--orange-500);
+  color: var(--white);
+}
+
+.feature-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.feature-text {
+  font-size: 0.9375rem;
+  color: var(--slate-600);
+}
+
+/* ==========================================================================
+   Payment & Enrollment Section
+   ========================================================================== */
+.enroll-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 36px;
+}
+
+.filter-chip {
+  padding: 9px 18px;
+  border-radius: var(--radius-full);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--slate-200);
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.filter-chip:hover {
+  background: rgba(255, 255, 255, 0.14);
+  color: var(--white);
+}
+
+.filter-chip.is-active {
+  background: var(--orange-500);
+  border-color: var(--orange-500);
+  color: var(--white);
+}
+
+.enroll-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.enroll-card {
+  display: flex;
+  flex-direction: column;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: var(--radius-lg);
+  padding: 26px 22px;
+  backdrop-filter: blur(10px);
+  transition: transform var(--transition-base), border-color var(--transition-base), background-color var(--transition-base), box-shadow var(--transition-base);
+}
+
+.enroll-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--orange-400);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.enroll-card.is-highlighted {
+  border-color: var(--orange-400);
+  box-shadow: 0 0 0 2px rgba(249, 115, 22, 0.35);
+}
+
+.enroll-card.is-hidden {
+  display: none;
+}
+
+.enroll-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.enroll-track-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: #fdba74;
+}
+
+.enroll-track-functional {
+  color: #93c5fd;
+}
+
+.enroll-region-pill {
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.enroll-region-india {
+  background: rgba(249, 115, 22, 0.2);
+  color: #fed7aa;
+  border: 1px solid rgba(249, 115, 22, 0.4);
+}
+
+.enroll-region-global {
+  background: rgba(59, 130, 246, 0.22);
+  color: #bfdbfe;
+  border: 1px solid rgba(96, 165, 250, 0.4);
+}
+
+.enroll-title {
+  color: var(--white);
+  font-size: 1.35rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.enroll-desc {
+  color: var(--slate-300);
+  font-size: 0.9rem;
+  margin-bottom: 18px;
+}
+
+.enroll-highlights {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 24px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  flex: 1;
+}
+
+.enroll-highlights li {
+  position: relative;
+  padding-left: 16px;
+  font-size: 0.85rem;
+  color: var(--slate-200);
+}
+
+.enroll-highlights li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--orange-400);
+}
+
+.enroll-card-alt .enroll-highlights li::before {
+  background: #93c5fd;
+}
+
+.enroll-card-footer {
+  margin-top: auto;
+}
+
+.enroll-note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 32px;
+  text-align: center;
+  font-size: 0.875rem;
+  color: var(--slate-300);
+}
+
+.enroll-note svg {
+  color: var(--orange-400);
+  flex-shrink: 0;
+}
+
+.enroll-note a {
+  color: #fdba74;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* ==========================================================================
+   About Us Section
+   ========================================================================== */
+.about-grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.about-brand-panel {
+  background: var(--white);
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-xl);
+  padding: 32px;
+  box-shadow: var(--shadow-md);
+}
+
+.about-logo-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  padding-bottom: 24px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--slate-200);
+}
+
+.about-logo-img {
+  max-height: 54px;
+  width: auto;
+}
+
+.about-logo-caption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.about-academy-tag {
+  background: var(--navy-900);
+  color: var(--white);
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  padding: 5px 12px;
+  border-radius: var(--radius-sm);
+}
+
+.about-tagline {
+  font-weight: 700;
+  color: var(--orange-600);
+  font-size: 0.9rem;
+}
+
+.about-pillars {
+  display: grid;
+  gap: 18px;
+}
+
+.pillar-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.pillar-num {
+  font-family: var(--font-display);
+  font-size: 0.875rem;
+  font-weight: 800;
+  color: var(--orange-600);
+  background: var(--orange-50);
+  border: 1px solid var(--orange-100);
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-sm);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.pillar-item h4 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.pillar-item p {
+  font-size: 0.9rem;
+  color: var(--slate-600);
+}
+
+.about-content .section-eyebrow {
+  margin-bottom: 14px;
+}
+
+.about-lead {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--navy-900);
+  margin-bottom: 16px;
+}
+
+.about-body {
+  color: var(--slate-600);
+  margin-bottom: 28px;
+}
+
+.about-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+/* ==========================================================================
+   Contact Section
+   ========================================================================== */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 0.92fr 1.08fr;
+  gap: 36px;
+  align-items: start;
+}
+
+.contact-info-stack {
+  display: grid;
+  gap: 18px;
+}
+
+.contact-info-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  background: var(--slate-50);
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.contact-info-card:hover {
+  border-color: var(--orange-400);
+  box-shadow: var(--shadow-sm);
+}
+
+.contact-icon-wrap {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  background: var(--orange-500);
+  color: var(--white);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.contact-icon-navy {
+  background: var(--navy-900);
+}
+
+.contact-card-label {
+  font-size: 0.8125rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--slate-500);
+  margin-bottom: 4px;
+}
+
+.contact-card-value {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--navy-900);
+  margin-bottom: 6px;
+  word-break: break-word;
+  transition: color var(--transition-fast);
+}
+
+.contact-card-value:hover {
+  color: var(--orange-500);
+}
+
+.contact-card-hint {
+  font-size: 0.875rem;
+  color: var(--slate-600);
+}
+
+.contact-social-box {
+  background: var(--navy-900);
+  color: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+}
+
+.contact-social-heading {
+  color: var(--white);
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.social-pill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.social-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 15px;
+  border-radius: var(--radius-full);
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: var(--white);
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition: background-color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.social-pill:hover {
+  background: var(--orange-500);
+  border-color: var(--orange-500);
+}
+
+/* Contact Inquiry Form */
+.contact-form-card {
+  background: var(--white);
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-xl);
+  padding: 32px;
+  box-shadow: var(--shadow-md);
+}
+
+.form-title {
+  font-size: 1.35rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.form-subtitle {
+  font-size: 0.9375rem;
+  color: var(--slate-600);
+  margin-bottom: 24px;
+}
+
+.inquiry-form {
+  display: grid;
+  gap: 18px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.form-group {
+  display: grid;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--navy-900);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 11px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--slate-300);
+  background: var(--slate-50);
+  color: var(--slate-900);
+  font-size: 0.9375rem;
+  transition: border-color var(--transition-fast), background-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--orange-500);
+  background: var(--white);
+  box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.15);
+}
+
+.form-feedback {
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.form-feedback.is-success {
+  background: #ecfdf5;
+  color: #065f46;
+  border: 1px solid #a7f3d0;
+}
+
+.form-feedback.is-error {
+  background: #fef2f2;
+  color: #991b1b;
+  border: 1px solid #fecaca;
+}
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+.site-footer {
+  background-color: var(--navy-950);
+  color: var(--slate-300);
+  padding-top: 64px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.35fr 0.85fr 0.95fr 1fr;
+  gap: 36px;
+  padding-bottom: 48px;
+}
+
+.footer-logo-badge {
+  display: inline-block;
+  background: var(--white);
+  padding: 10px 14px;
+  border-radius: var(--radius-md);
+  margin-bottom: 16px;
+}
+
+.footer-logo-img {
+  height: 34px;
+  width: auto;
+}
+
+.footer-brand-title {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: var(--white);
+  margin-bottom: 4px;
+}
+
+.footer-tagline {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--orange-400);
+  margin-bottom: 12px;
+}
+
+.footer-about {
+  font-size: 0.875rem;
+  color: var(--slate-300);
+  max-width: 310px;
+}
+
+.footer-heading {
+  color: var(--white);
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.footer-links {
+  display: grid;
+  gap: 10px;
+}
+
+.footer-links a {
+  font-size: 0.875rem;
+  color: var(--slate-300);
+  transition: color var(--transition-fast);
+}
+
+.footer-links a:hover {
+  color: var(--orange-400);
+}
+
+.footer-socials {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.footer-social-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: var(--white);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.footer-social-btn:hover {
+  background: var(--orange-500);
+  border-color: var(--orange-500);
+  transform: translateY(-2px);
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-block: 20px;
+  font-size: 0.84rem;
+  color: var(--slate-500);
+}
+
+.footer-bottom-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+/* ==========================================================================
+   Subtle Scroll Reveal Animations
+   ========================================================================== */
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 550ms cubic-bezier(0.22, 1, 0.36, 1), transform 550ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .btn,
+  .course-card,
+  .feature-card,
+  .enroll-card {
+    transition: none;
+  }
+}
+
+/* ==========================================================================
+   Responsive Breakpoints
+   ========================================================================== */
+@media (max-width: 1100px) {
+  .enroll-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .desktop-nav .nav-list {
+    gap: 16px;
+  }
+}
+
+@media (max-width: 960px) {
+  .desktop-nav,
+  .header-cta {
+    display: none;
+  }
+
+  .mobile-menu-toggle {
+    display: flex;
+  }
+
+  .hero-grid,
+  .courses-grid,
+  .about-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .features-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .top-bar {
+    display: none;
+  }
+
+  .section {
+    padding-block: 64px;
+  }
+
+  .hero-section {
+    padding-block: 56px 68px;
+  }
+
+  .container {
+    padding-inline: 18px;
+  }
+
+  .brand-separator,
+  .brand-academy-sub {
+    display: none;
+  }
+
+  .brand-logo {
+    height: 32px;
+  }
+
+  .curriculum-list,
+  .features-grid,
+  .enroll-grid,
+  .form-row,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .course-card,
+  .contact-form-card,
+  .about-brand-panel {
+    padding: 24px 20px;
+  }
+
+  .hero-cta-group .btn {
+    width: 100%;
+  }
+}
+  </style>
+
+  <!-- Structured Data (SEO) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      "name": "GOHRA ACADEMY",
+      "description": "Gohra Academy is a learning initiative by Gohra Technologies focused on delivering practical Microsoft Dynamics 365 training and helping learners develop industry-relevant skills.",
+      "slogan": "Learn. Practice. Grow.",
+      "email": "hello@thegohra.com",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Gohra Technologies",
+        "url": "https://www.thegohra.com/"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Microsoft Dynamics 365 Finance & Operations Training Programs",
+        "itemListElement": [
+          {
+            "@type": "Course",
+            "name": "D365 Finance & Operations – Technical Training",
+            "description": "Practical training covering X++ Programming, D365 F&O Development, Tables, Forms and Classes, Extensions and Chain of Command, SSRS Reports, Data Entities and Integrations, Workflows and Batch Jobs, and Practical Projects."
+          },
+          {
+            "@type": "Course",
+            "name": "D365 Finance & Operations – Functional Training",
+            "description": "Practical training covering D365 F&O Fundamentals, Finance Business Processes, Supply Chain Management Concepts, Functional Configuration, Business Scenarios, and Practical Learning."
+          }
+        ]
+      }
+    }
+  </script>
+</head>
+<body>
+  <!-- Skip Link for Accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Top Utility Bar -->
+  <div class="top-bar" role="region" aria-label="Academy Tagline and Contact">
+    <div class="container top-bar-inner">
+      <div class="top-bar-left">
+        <span class="top-bar-pill">Gohra Technologies Initiative</span>
+        <span class="top-bar-tagline">Learn. Practice. Grow.</span>
+      </div>
+      <div class="top-bar-right">
+        <a href="mailto:hello@thegohra.com" class="top-bar-link">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2" />
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+          </svg>
+          <span>hello@thegohra.com</span>
+        </a>
+        <span class="top-bar-divider" aria-hidden="true">|</span>
+        <a href="https://www.thegohra.com/" target="_blank" rel="noopener noreferrer" class="top-bar-link">
+          <span>thegohra.com</span>
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M7 17 17 7M7 7h10v10" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Header & Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-lockup" aria-label="GOHRA ACADEMY Home">
+        <img
+          src="assets/gohra-logo.png"
+          alt="Gohra Technologies Logo"
+          class="brand-logo"
+          width="136"
+          height="40"
+        />
+        <span class="brand-separator" aria-hidden="true"></span>
+        <span class="brand-text-group">
+          <span class="brand-academy-name">GOHRA ACADEMY</span>
+          <span class="brand-academy-sub">Learn. Practice. Grow.</span>
+        </span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link is-active">Home</a></li>
+          <li><a href="#courses" class="nav-link">Training Programs</a></li>
+          <li><a href="#why-us" class="nav-link">Why Gohra Academy</a></li>
+          <li><a href="#enroll" class="nav-link">Enrollment</a></li>
+          <li><a href="#about" class="nav-link">About Us</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#enroll" class="btn btn-primary btn-sm header-cta">Enroll Now</a>
+        <button
+          type="button"
+          class="mobile-menu-toggle"
+          id="mobile-menu-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-drawer" id="mobile-nav-drawer" hidden>
+      <nav class="container mobile-nav-inner" aria-label="Mobile Navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="#home" class="mobile-nav-link">Home</a></li>
+          <li><a href="#courses" class="mobile-nav-link">Training Programs</a></li>
+          <li><a href="#why-us" class="mobile-nav-link">Why Gohra Academy</a></li>
+          <li><a href="#enroll" class="mobile-nav-link">Enrollment</a></li>
+          <li><a href="#about" class="mobile-nav-link">About Us</a></li>
+          <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+        </ul>
+        <div class="mobile-nav-actions">
+          <a href="#courses" class="btn btn-outline-navy btn-block">Explore Courses</a>
+          <a href="#enroll" class="btn btn-primary btn-block">Enroll Now</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-orange" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-blue" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-badges">
+            <span class="hero-badge">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              Microsoft Dynamics 365 F&amp;O Institute
+            </span>
+            <span class="hero-tagline-chip">Learn. Practice. Grow.</span>
+          </div>
+
+          <h1 class="hero-title">
+            Build Your Career in <span class="text-accent-orange">Microsoft Dynamics 365</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Master Microsoft Dynamics 365 Finance &amp; Operations with practical, industry-oriented technical and functional training.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#courses" class="btn btn-primary btn-lg">
+              <span>Explore Courses</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="#enroll" class="btn btn-white-outline btn-lg">
+              <span>Enroll Now</span>
+            </a>
+          </div>
+
+          <div class="hero-trust-strip">
+            <div class="trust-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                <path d="M6 12v5c3 3 9 3 12 0v-5" />
+              </svg>
+              <span>Live Online Training</span>
+            </div>
+            <div class="trust-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polyline points="16 18 22 12 16 6" />
+                <polyline points="8 6 2 12 8 18" />
+              </svg>
+              <span>Hands-On Technical &amp; Functional Tracks</span>
+            </div>
+            <div class="trust-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>
+              <span>Backed by Gohra Technologies</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Hero Track Explorer Card -->
+        <div class="hero-visual reveal" data-delay="150">
+          <div class="academy-console-card" role="region" aria-label="Dynamics 365 Track Overview">
+            <div class="console-header">
+              <div class="console-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="console-title">GOHRA ACADEMY · D365 F&amp;O</span>
+              <span class="console-status">Live Tracks</span>
+            </div>
+
+            <div class="console-tabs" role="tablist" aria-label="Preview Training Track">
+              <button
+                type="button"
+                class="console-tab is-active"
+                role="tab"
+                aria-selected="true"
+                data-preview-track="technical"
+              >
+                Technical Track
+              </button>
+              <button
+                type="button"
+                class="console-tab"
+                role="tab"
+                aria-selected="false"
+                data-preview-track="functional"
+              >
+                Functional Track
+              </button>
+            </div>
+
+            <div class="console-body" id="hero-track-preview">
+              <!-- Populated / toggled smoothly via JS, with Technical default rendered inline for zero-JS/SEO -->
+              <div class="console-track-panel is-active" data-panel="technical">
+                <div class="panel-header">
+                  <span class="panel-badge">X++ &amp; Enterprise Development</span>
+                  <h2 class="panel-heading">D365 F&amp;O – Technical Training</h2>
+                </div>
+                <ul class="panel-modules">
+                  <li><span class="mod-dot"></span>X++ Programming &amp; D365 F&amp;O Development</li>
+                  <li><span class="mod-dot"></span>Tables, Forms, Classes &amp; Extensions (CoC)</li>
+                  <li><span class="mod-dot"></span>SSRS Reports, Data Entities &amp; Integrations</li>
+                  <li><span class="mod-dot"></span>Workflows, Batch Jobs &amp; Practical Projects</li>
+                </ul>
+                <div class="panel-footer">
+                  <a href="#course-technical" class="panel-link">View Full Technical Syllabus &rarr;</a>
+                </div>
+              </div>
+
+              <div class="console-track-panel" data-panel="functional" hidden>
+                <div class="panel-header">
+                  <span class="panel-badge panel-badge-navy">Finance &amp; Supply Chain</span>
+                  <h2 class="panel-heading">D365 F&amp;O – Functional Training</h2>
+                </div>
+                <ul class="panel-modules">
+                  <li><span class="mod-dot"></span>D365 F&amp;O Fundamentals &amp; Navigation</li>
+                  <li><span class="mod-dot"></span>Finance Business Processes</li>
+                  <li><span class="mod-dot"></span>Supply Chain Management Concepts</li>
+                  <li><span class="mod-dot"></span>Functional Configuration &amp; Business Scenarios</li>
+                </ul>
+                <div class="panel-footer">
+                  <a href="#course-functional" class="panel-link">View Full Functional Syllabus &rarr;</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="console-bottom-bar">
+              <span><strong>2</strong> Specialized Tracks</span>
+              <span class="bar-sep" aria-hidden="true">•</span>
+              <span><strong>India &amp; Global</strong> Enrollment</span>
+              <span class="bar-sep" aria-hidden="true">•</span>
+              <a href="#enroll" class="bar-action">Enroll Now &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Training Programs Section -->
+    <section id="courses" class="section section-light">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Training Programs</span>
+          <h2 class="section-title">Specialized Microsoft Dynamics 365 F&amp;O Programs</h2>
+          <p class="section-description">
+            Choose the career path aligned with your goals—deep-dive enterprise development with X++ or end-to-end Finance and Supply Chain functional mastery.
+          </p>
+        </div>
+
+        <div class="courses-grid">
+          <!-- Course 1: Technical Training -->
+          <article id="course-technical" class="course-card course-card-technical reveal">
+            <div class="course-card-top">
+              <div class="course-icon-box" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="16 18 22 12 16 6" />
+                  <polyline points="8 6 2 12 8 18" />
+                  <line x1="14" y1="4" x2="10" y2="20" />
+                </svg>
+              </div>
+              <div class="course-meta-badges">
+                <span class="badge badge-orange">Technical Track</span>
+                <span class="badge badge-navy-soft">Hands-On Development</span>
+              </div>
+            </div>
+
+            <h3 class="course-title">D365 Finance &amp; Operations – Technical Training</h3>
+            <p class="course-summary">
+              Designed for aspiring and practicing D365 developers looking to master X++ architecture, extensible customizations, enterprise integrations, and reporting.
+            </p>
+
+            <div class="course-curriculum-box">
+              <h4 class="curriculum-heading">What You Will Master</h4>
+              <ul class="curriculum-list">
+                <li>
+                  <span class="check-icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
+                  </span>
+                  <span>X++ Programming</span>
+                </li>
+                <li>
+                  <span class="check-icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
+                  </span>
+                  <span>D365 F&amp;O Development</span>
+                </li>
+                <li>
+                  <span class="check-icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
+                  </span>
+                  <span>Tables, Forms and Classes</span>
+                </li>
+                <li>
+                  <span class="check-icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
+                  </span>
+                  <span>Extensions and Chain of Command</span>
+                </li>
+                <li>
+                  <span class="check-icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
+                  </span>
+                  <span>SSRS Reports</span>
+                </li>
+                <li>
+                  <span class="check-icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
+                  </span>
+                  <span>Data Entities and Integrations</span>
+                </li>
+                <li>
+                  <span class="check-icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
+                  </span>
+                  <span>Workflows and Batch Jobs</span>
+                </li>
+                <li>
+                  <span class="check-icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
+                  </span>
+                  <span>Practical Projects</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="course-card-footer">
+              <a href="#enroll" class="btn btn-primary btn-block" data-select-track="technical">
+                <span>Enroll in Technical Training</span>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Course 2: Functional Training -->
+          <article id="course-functional" class="course-card course-card-functional reveal" data-delay="120">
+            <div class="course-card-top">
+              <div class="course-icon-box course-icon-navy" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="3" width="7" height="7" rx="1" />
+                  <rect x="14" y="3" width="7" height="7" rx="1" />
+                  <rect x="14" y="14" width="7" height="7" rx="1" />
+                  <rect x="3" y="14" width="7" height="7" rx="1" />
+                </svg>
+              </div>
+              <div class="course-meta-badges">
+                <span class="badge badge-navy">Functional Track</span>
+                <span class="badge badge-orange-soft">Business &amp; Configuration</span>
+              </div>
+            </div>
+
+            <h3 class="course-title">D365 Finance &amp; Operations – Functional Training</h3>
+            <p class="course-summary">
+              Built for future functional consultants and business analysts aiming to configure Finance and Supply Chain processes for real enterprise operations.
+            </p>
+
+            <div class="course-curriculum-box">
+              <h4 class="curriculum-heading">What You Will Master</h4>
+              <ul class="curriculum-list curriculum-list-functional">
+                <li>
+                  <span class="check-icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
+                  </span>
+                  <span>D365 F&amp;O Fundamentals</span>
+                </li>
+                <li>
+                  <span class="check-icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
+                  </span>
+                  <span>Finance Business Processes</span>
+                </li>
+                <li>
+                  <span class="check-icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
+                  </span>
+                  <span>Supply Chain Management Concepts</span>
+                </li>
+                <li>
+                  <span class="check-icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
+                  </span>
+                  <span>Functional Configuration</span>
+                </li>
+                <li>
+                  <span class="check-icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
+                  </span>
+                  <span>Business Scenarios</span>
+                </li>
+                <li>
+                  <span class="check-icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
+                  </span>
+                  <span>Practical Learning</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="course-card-footer">
+              <a href="#enroll" class="btn btn-navy btn-block" data-select-track="functional">
+                <span>Enroll in Functional Training</span>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Gohra Academy Section -->
+    <section id="why-us" class="section section-white">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Why Choose Gohra Academy?</span>
+          <h2 class="section-title">Practical Microsoft ERP Education Built Around Real Implementations</h2>
+          <p class="section-description">
+            Guided by the consulting experience of Gohra Technologies, our learning methodology bridges classroom concepts and live enterprise environments.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+              </svg>
+            </div>
+            <h3 class="feature-title">Experienced D365 Professionals</h3>
+            <p class="feature-text">
+              Learn directly from Dynamics 365 practitioners who bring enterprise implementation perspective into every session.
+            </p>
+          </article>
+
+          <article class="feature-card reveal" data-delay="60">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="3" width="20" height="14" rx="2" />
+                <line x1="8" y1="21" x2="16" y2="21" />
+                <line x1="12" y1="17" x2="12" y2="21" />
+              </svg>
+            </div>
+            <h3 class="feature-title">Live Online Training</h3>
+            <p class="feature-text">
+              Interactive, instructor-led online classes where you can ask questions, follow demonstrations, and engage in real time.
+            </p>
+          </article>
+
+          <article class="feature-card reveal" data-delay="120">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+              </svg>
+            </div>
+            <h3 class="feature-title">Practical Hands-on Learning</h3>
+            <p class="feature-text">
+              Go beyond slides with guided coding exercises, system configurations, and structured practice tasks in D365 F&amp;O.
+            </p>
+          </article>
+
+          <article class="feature-card reveal" data-delay="180">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+              </svg>
+            </div>
+            <h3 class="feature-title">Industry-Relevant Curriculum</h3>
+            <p class="feature-text">
+              Focused modules covering modern D365 F&amp;O standards—from Chain of Command extensions to core Finance and SCM workflows.
+            </p>
+          </article>
+
+          <article class="feature-card reveal" data-delay="240">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M2 12h20" />
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+              </svg>
+            </div>
+            <h3 class="feature-title">Real-World Scenarios</h3>
+            <p class="feature-text">
+              Explore practical business use cases, reporting requirements, and integration patterns modeled on actual client projects.
+            </p>
+          </article>
+
+          <article class="feature-card reveal" data-delay="300">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+              </svg>
+            </div>
+            <h3 class="feature-title">Learning Resources and Support</h3>
+            <p class="feature-text">
+              Structured study references, guided project walkthroughs, and dedicated trainer support to reinforce your progress.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Payment & Enrollment Section -->
+    <section id="enroll" class="section section-navy">
+      <div class="container">
+        <div class="section-header section-header-dark reveal">
+          <span class="section-eyebrow section-eyebrow-light">Payment &amp; Enrollment</span>
+          <h2 class="section-title">Select Your Program &amp; Region to Enroll</h2>
+          <p class="section-description">
+            Choose your preferred Dynamics 365 F&amp;O training track and region below. Each enrollment button opens our official Razorpay payment checkout in a new tab.
+          </p>
+        </div>
+
+        <!-- Reusable Filter Controls -->
+        <div class="enroll-controls reveal" role="group" aria-label="Filter enrollment options by track or region">
+          <button type="button" class="filter-chip is-active" data-enroll-filter="all">All Options (4)</button>
+          <button type="button" class="filter-chip" data-enroll-filter="technical">Technical Track</button>
+          <button type="button" class="filter-chip" data-enroll-filter="functional">Functional Track</button>
+          <button type="button" class="filter-chip" data-enroll-filter="india">India</button>
+          <button type="button" class="filter-chip" data-enroll-filter="global">Global</button>
+        </div>
+
+        <div class="enroll-grid" id="enroll-grid">
+          <!-- Option 1: Technical - India -->
+          <article class="enroll-card reveal" data-track="technical" data-region="india">
+            <div class="enroll-card-header">
+              <span class="enroll-track-label">Technical Training</span>
+              <span class="enroll-region-pill enroll-region-india">India</span>
+            </div>
+            <h3 class="enroll-title">Technical – India</h3>
+            <p class="enroll-desc">
+              D365 Finance &amp; Operations Technical Training enrollment for learners residing in India.
+            </p>
+            <ul class="enroll-highlights">
+              <li>X++ Programming &amp; F&amp;O Development</li>
+              <li>Extensions, Chain of Command &amp; SSRS</li>
+              <li>Data Entities, Batch Jobs &amp; Projects</li>
+            </ul>
+            <div class="enroll-card-footer">
+              <a
+                href="https://rzp.io/rzp/DynamicsIndia"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-block enroll-btn"
+                aria-label="Enroll in Technical – India via Razorpay (opens in a new tab)"
+              >
+                <span>Enroll Now (India)</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                  <polyline points="15 3 21 3 21 9" />
+                  <line x1="10" y1="14" x2="21" y2="3" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Option 2: Technical - Global -->
+          <article class="enroll-card reveal" data-delay="80" data-track="technical" data-region="global">
+            <div class="enroll-card-header">
+              <span class="enroll-track-label">Technical Training</span>
+              <span class="enroll-region-pill enroll-region-global">Global</span>
+            </div>
+            <h3 class="enroll-title">Technical – Global</h3>
+            <p class="enroll-desc">
+              D365 Finance &amp; Operations Technical Training enrollment for international learners worldwide.
+            </p>
+            <ul class="enroll-highlights">
+              <li>X++ Programming &amp; F&amp;O Development</li>
+              <li>Extensions, Chain of Command &amp; SSRS</li>
+              <li>Data Entities, Batch Jobs &amp; Projects</li>
+            </ul>
+            <div class="enroll-card-footer">
+              <a
+                href="https://rzp.io/rzp/dynamicsglobal"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-block enroll-btn"
+                aria-label="Enroll in Technical – Global via Razorpay (opens in a new tab)"
+              >
+                <span>Enroll Now (Global)</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                  <polyline points="15 3 21 3 21 9" />
+                  <line x1="10" y1="14" x2="21" y2="3" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Option 3: Functional - India -->
+          <article class="enroll-card enroll-card-alt reveal" data-delay="160" data-track="functional" data-region="india">
+            <div class="enroll-card-header">
+              <span class="enroll-track-label enroll-track-functional">Functional Training</span>
+              <span class="enroll-region-pill enroll-region-india">India</span>
+            </div>
+            <h3 class="enroll-title">Functional – India</h3>
+            <p class="enroll-desc">
+              D365 Finance &amp; Operations Functional Training enrollment for learners residing in India.
+            </p>
+            <ul class="enroll-highlights">
+              <li>D365 F&amp;O Fundamentals &amp; Config</li>
+              <li>Finance Business Processes</li>
+              <li>SCM Concepts &amp; Business Scenarios</li>
+            </ul>
+            <div class="enroll-card-footer">
+              <a
+                href="https://rzp.io/rzp/functionalIndia"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-white btn-block enroll-btn"
+                aria-label="Enroll in Functional – India via Razorpay (opens in a new tab)"
+              >
+                <span>Enroll Now (India)</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                  <polyline points="15 3 21 3 21 9" />
+                  <line x1="10" y1="14" x2="21" y2="3" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Option 4: Functional - Global -->
+          <article class="enroll-card enroll-card-alt reveal" data-delay="240" data-track="functional" data-region="global">
+            <div class="enroll-card-header">
+              <span class="enroll-track-label enroll-track-functional">Functional Training</span>
+              <span class="enroll-region-pill enroll-region-global">Global</span>
+            </div>
+            <h3 class="enroll-title">Functional – Global</h3>
+            <p class="enroll-desc">
+              D365 Finance &amp; Operations Functional Training enrollment for international learners worldwide.
+            </p>
+            <ul class="enroll-highlights">
+              <li>D365 F&amp;O Fundamentals &amp; Config</li>
+              <li>Finance Business Processes</li>
+              <li>SCM Concepts &amp; Business Scenarios</li>
+            </ul>
+            <div class="enroll-card-footer">
+              <a
+                href="https://rzp.io/rzp/functionalglobal"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-white btn-block enroll-btn"
+                aria-label="Enroll in Functional – Global via Razorpay (opens in a new tab)"
+              >
+                <span>Enroll Now (Global)</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                  <polyline points="15 3 21 3 21 9" />
+                  <line x1="10" y1="14" x2="21" y2="3" />
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <p class="enroll-note reveal">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+            <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+          </svg>
+          <span>Payments are processed securely via Razorpay. Have a question before enrolling? <a href="mailto:hello@thegohra.com">Email hello@thegohra.com</a>.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="section section-light">
+      <div class="container about-grid">
+        <div class="about-brand-panel reveal">
+          <div class="about-logo-card">
+            <img
+              src="assets/gohra-logo.png"
+              alt="Gohra Technologies Official Logo"
+              class="about-logo-img"
+              width="210"
+              height="62"
+              loading="lazy"
+            />
+            <div class="about-logo-caption">
+              <span class="about-academy-tag">GOHRA ACADEMY</span>
+              <span class="about-tagline">Learn. Practice. Grow.</span>
+            </div>
+          </div>
+
+          <div class="about-pillars">
+            <div class="pillar-item">
+              <span class="pillar-num">01</span>
+              <div>
+                <h4>Learn</h4>
+                <p>Structured D365 F&amp;O technical and functional concepts taught clearly from the ground up.</p>
+              </div>
+            </div>
+            <div class="pillar-item">
+              <span class="pillar-num">02</span>
+              <div>
+                <h4>Practice</h4>
+                <p>Hands-on labs, system configurations, X++ development exercises, and practical projects.</p>
+              </div>
+            </div>
+            <div class="pillar-item">
+              <span class="pillar-num">03</span>
+              <div>
+                <h4>Grow</h4>
+                <p>Develop industry-relevant Microsoft Dynamics 365 capabilities for modern enterprise teams.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content reveal" data-delay="120">
+          <span class="section-eyebrow">About Us</span>
+          <h2 class="section-title">An Educational Initiative by Gohra Technologies</h2>
+          <p class="about-lead">
+            Gohra Academy is a learning initiative by Gohra Technologies focused on delivering practical Microsoft Dynamics 365 training and helping learners develop industry-relevant skills.
+          </p>
+          <p class="about-body">
+            Rooted in Gohra Technologies' experience as a Microsoft Dynamics 365 solutions provider, Gohra Academy equips aspiring developers, functional consultants, and enterprise professionals with structured, practical knowledge in Dynamics 365 Finance &amp; Operations.
+          </p>
+
+          <div class="about-actions">
+            <a href="https://www.thegohra.com/" target="_blank" rel="noopener noreferrer" class="btn btn-navy">
+              <span>Visit Gohra Technologies</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                <polyline points="15 3 21 3 21 9" />
+                <line x1="10" y1="14" x2="21" y2="3" />
+              </svg>
+            </a>
+            <a href="#courses" class="btn btn-outline-navy">Explore Curriculum</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-white">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Contact Us</span>
+          <h2 class="section-title">Get in Touch with Gohra Academy</h2>
+          <p class="section-description">
+            Have questions about our Technical or Functional Dynamics 365 Finance &amp; Operations training programs? Reach out directly to our team.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Direct Contact Information -->
+          <div class="contact-info-stack reveal">
+            <div class="contact-info-card">
+              <div class="contact-icon-wrap" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="contact-card-label">Email Us</h3>
+                <a href="mailto:hello@thegohra.com" class="contact-card-value">hello@thegohra.com</a>
+                <p class="contact-card-hint">Direct inquiries for training programs &amp; enrollment support.</p>
+              </div>
+            </div>
+
+            <div class="contact-info-card">
+              <div class="contact-icon-wrap contact-icon-navy" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10" />
+                  <line x1="2" y1="12" x2="22" y2="12" />
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="contact-card-label">Parent Company Website</h3>
+                <a href="https://www.thegohra.com/" target="_blank" rel="noopener noreferrer" class="contact-card-value">
+                  https://www.thegohra.com/
+                </a>
+                <p class="contact-card-hint">Explore Gohra Technologies &amp; our Microsoft Dynamics 365 services.</p>
+              </div>
+            </div>
+
+            <div class="contact-social-box">
+              <h3 class="contact-social-heading">Connect on Social Media</h3>
+              <div class="social-pill-list">
+                <a href="https://www.linkedin.com/company/gohra-technologies/" target="_blank" rel="noopener noreferrer" class="social-pill">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                  </svg>
+                  <span>LinkedIn</span>
+                </a>
+                <a href="https://www.instagram.com/thegohra" target="_blank" rel="noopener noreferrer" class="social-pill">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                  </svg>
+                  <span>Instagram</span>
+                </a>
+                <a href="https://api.whatsapp.com/send?phone=9289280645" target="_blank" rel="noopener noreferrer" class="social-pill">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m5.81 14.08c-.24.69-1.42 1.32-1.97 1.4-.52.08-1.18.11-1.91-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5.01-4.37-5.16-4.57-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.61-.38.81-.38.2 0 .4 0 .58.01.19.01.44-.07.69.53.25.61.86 2.1.94 2.25.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.79 1.3 1.7 2.11 1.17 1.04 2.15 1.36 2.45 1.51.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.28.1 1.77.83 2.07.98.3.15.5.23.58.35.08.13.08.73-.16 1.42z" />
+                  </svg>
+                  <span>WhatsApp</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Email Inquiry Composer -->
+          <div class="contact-form-card reveal" data-delay="120">
+            <h3 class="form-title">Send a Training Inquiry</h3>
+            <p class="form-subtitle">
+              Fill in your details below to compose a pre-addressed email directly to <strong>hello@thegohra.com</strong>.
+            </p>
+            <form id="inquiry-form" class="inquiry-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="inq-name">Full Name</label>
+                  <input type="text" id="inq-name" name="name" placeholder="Enter your name" required />
+                </div>
+                <div class="form-group">
+                  <label for="inq-email">Email Address</label>
+                  <input type="email" id="inq-email" name="email" placeholder="you@example.com" required />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="inq-program">Program of Interest</label>
+                  <select id="inq-program" name="program">
+                    <option value="D365 F&O Technical Training">D365 F&amp;O – Technical Training</option>
+                    <option value="D365 F&O Functional Training">D365 F&amp;O – Functional Training</option>
+                    <option value="Both Technical & Functional">Both Technical &amp; Functional</option>
+                    <option value="General Inquiry">General Inquiry</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="inq-region">Region</label>
+                  <select id="inq-region" name="region">
+                    <option value="India">India</option>
+                    <option value="Global">Global</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="inq-message">Message</label>
+                <textarea id="inq-message" name="message" rows="4" placeholder="Tell us about your learning goals or questions..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block">
+                <span>Compose Email to hello@thegohra.com</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13" />
+                  <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                </svg>
+              </button>
+
+              <div id="form-feedback" class="form-feedback" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <div class="footer-logo-badge">
+          <img
+            src="assets/gohra-logo.png"
+            alt="Gohra Technologies Logo"
+            class="footer-logo-img"
+            width="130"
+            height="38"
+            loading="lazy"
+          />
+        </div>
+        <p class="footer-brand-title">GOHRA ACADEMY</p>
+        <p class="footer-tagline">Learn. Practice. Grow.</p>
+        <p class="footer-about">
+          An educational initiative by Gohra Technologies delivering practical Microsoft Dynamics 365 Finance &amp; Operations training.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="footer-heading">Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#courses">Training Programs</a></li>
+          <li><a href="#why-us">Why Gohra Academy</a></li>
+          <li><a href="#enroll">Enrollment</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-heading">Enrollment Links</h3>
+        <ul class="footer-links">
+          <li><a href="https://rzp.io/rzp/DynamicsIndia" target="_blank" rel="noopener noreferrer">Technical – India</a></li>
+          <li><a href="https://rzp.io/rzp/dynamicsglobal" target="_blank" rel="noopener noreferrer">Technical – Global</a></li>
+          <li><a href="https://rzp.io/rzp/functionalIndia" target="_blank" rel="noopener noreferrer">Functional – India</a></li>
+          <li><a href="https://rzp.io/rzp/functionalglobal" target="_blank" rel="noopener noreferrer">Functional – Global</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-heading">Connect</h3>
+        <ul class="footer-links">
+          <li><a href="mailto:hello@thegohra.com">hello@thegohra.com</a></li>
+          <li><a href="https://www.thegohra.com/" target="_blank" rel="noopener noreferrer">www.thegohra.com</a></li>
+        </ul>
+        <div class="footer-socials" aria-label="Social Media Links">
+          <a href="https://www.linkedin.com/company/gohra-technologies/" target="_blank" rel="noopener noreferrer" aria-label="Gohra Technologies on LinkedIn" class="footer-social-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+            </svg>
+          </a>
+          <a href="https://www.instagram.com/thegohra" target="_blank" rel="noopener noreferrer" aria-label="Gohra Technologies on Instagram" class="footer-social-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+            </svg>
+          </a>
+          <a href="https://api.whatsapp.com/send?phone=9289280645" target="_blank" rel="noopener noreferrer" aria-label="Gohra Technologies on WhatsApp" class="footer-social-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m5.81 14.08c-.24.69-1.42 1.32-1.97 1.4-.52.08-1.18.11-1.91-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5.01-4.37-5.16-4.57-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.61-.38.81-.38.2 0 .4 0 .58.01.19.01.44-.07.69.53.25.61.86 2.1.94 2.25.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.79 1.3 1.7 2.11 1.17 1.04 2.15 1.36 2.45 1.51.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.28.1 1.77.83 2.07.98.3.15.5.23.58.35.08.13.08.73-.16 1.42z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; <span id="current-year">2026</span> GOHRA ACADEMY — An Educational Initiative by Gohra Technologies. All rights reserved.</p>
+        <p>Learn. Practice. Grow.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+/**
+ * GOHRA ACADEMY – Interactive UI Components
+ * Modular vanilla JavaScript for navigation, track previews,
+ * enrollment filtering, scroll animations, and inquiry composition.
+ */
+
+(function () {
+  'use strict';
+
+  /**
+   * Initialize sticky header shadow and responsive mobile navigation drawer.
+   */
+  function initNavigation() {
+    const header = document.getElementById('site-header');
+    const toggleBtn = document.getElementById('mobile-menu-toggle');
+    const drawer = document.getElementById('mobile-nav-drawer');
+
+    if (!header || !toggleBtn || !drawer) return;
+
+    const closeDrawer = () => {
+      toggleBtn.setAttribute('aria-expanded', 'false');
+      drawer.hidden = true;
+    };
+
+    const openDrawer = () => {
+      toggleBtn.setAttribute('aria-expanded', 'true');
+      drawer.hidden = false;
+    };
+
+    toggleBtn.addEventListener('click', () => {
+      const isExpanded = toggleBtn.getAttribute('aria-expanded') === 'true';
+      if (isExpanded) {
+        closeDrawer();
+      } else {
+        openDrawer();
+      }
+    });
+
+    drawer.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', closeDrawer);
+    });
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && !drawer.hidden) {
+        closeDrawer();
+        toggleBtn.focus();
+      }
+    });
+
+    document.addEventListener('click', (event) => {
+      if (!drawer.hidden && !header.contains(event.target)) {
+        closeDrawer();
+      }
+    });
+
+    window.addEventListener('resize', () => {
+      if (window.innerWidth > 960 && !drawer.hidden) {
+        closeDrawer();
+      }
+    });
+
+    const handleScroll = () => {
+      header.classList.toggle('is-scrolled', window.scrollY > 12);
+    };
+
+    handleScroll();
+    window.addEventListener('scroll', handleScroll, { passive: true });
+  }
+
+  /**
+   * Highlight active desktop navigation link based on visible section.
+   */
+  function initScrollSpy() {
+    const navLinks = Array.from(document.querySelectorAll('.desktop-nav .nav-link'));
+    const sections = navLinks
+      .map((link) => {
+        const id = link.getAttribute('href');
+        return id && id.startsWith('#') ? document.querySelector(id) : null;
+      })
+      .filter(Boolean);
+
+    if (!navLinks.length || !sections.length || !('IntersectionObserver' in window)) return;
+
+    const setActiveLink = (sectionId) => {
+      navLinks.forEach((link) => {
+        const matches = link.getAttribute('href') === `#${sectionId}`;
+        link.classList.toggle('is-active', matches);
+      });
+    };
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const visible = entries
+          .filter((entry) => entry.isIntersecting)
+          .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
+
+        if (visible.length > 0) {
+          setActiveLink(visible[0].target.id);
+        }
+      },
+      {
+        rootMargin: '-25% 0px -55% 0px',
+        threshold: [0.15, 0.4, 0.65],
+      }
+    );
+
+    sections.forEach((section) => observer.observe(section));
+  }
+
+  /**
+   * Interactive track preview switcher in the Hero console card.
+   */
+  function initHeroTrackTabs() {
+    const tabs = Array.from(document.querySelectorAll('[data-preview-track]'));
+    const panels = Array.from(document.querySelectorAll('[data-panel]'));
+
+    if (!tabs.length || !panels.length) return;
+
+    const activateTrack = (trackName) => {
+      tabs.forEach((tab) => {
+        const isActive = tab.dataset.previewTrack === trackName;
+        tab.classList.toggle('is-active', isActive);
+        tab.setAttribute('aria-selected', String(isActive));
+      });
+
+      panels.forEach((panel) => {
+        const isMatch = panel.dataset.panel === trackName;
+        panel.hidden = !isMatch;
+        panel.classList.toggle('is-active', isMatch);
+      });
+    };
+
+    tabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        activateTrack(tab.dataset.previewTrack);
+      });
+    });
+  }
+
+  /**
+   * Filter enrollment cards by track or region and link course CTAs directly.
+   */
+  function initEnrollmentFilter() {
+    const filterButtons = Array.from(document.querySelectorAll('[data-enroll-filter]'));
+    const enrollCards = Array.from(document.querySelectorAll('#enroll-grid .enroll-card'));
+    const trackJumpButtons = Array.from(document.querySelectorAll('[data-select-track]'));
+
+    if (!filterButtons.length || !enrollCards.length) return;
+
+    const applyFilter = (filterValue, highlightMatch = false) => {
+      filterButtons.forEach((btn) => {
+        btn.classList.toggle('is-active', btn.dataset.enrollFilter === filterValue);
+      });
+
+      enrollCards.forEach((card) => {
+        const track = card.dataset.track;
+        const region = card.dataset.region;
+        const matches =
+          filterValue === 'all' || track === filterValue || region === filterValue;
+
+        card.classList.toggle('is-hidden', !matches);
+        card.classList.remove('is-highlighted');
+
+        if (matches && highlightMatch && filterValue !== 'all') {
+          card.classList.add('is-highlighted');
+        }
+      });
+    };
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        applyFilter(btn.dataset.enrollFilter, false);
+      });
+    });
+
+    trackJumpButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const track = btn.dataset.selectTrack;
+        if (track) {
+          applyFilter(track, true);
+        }
+      });
+    });
+  }
+
+  /**
+   * Subtle scroll-reveal animations using IntersectionObserver.
+   */
+  function initScrollReveal() {
+    const elements = Array.from(document.querySelectorAll('.reveal'));
+    if (!elements.length) return;
+
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+      elements.forEach((el) => el.classList.add('is-visible'));
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      (entries, obs) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          const delay = Number(entry.target.dataset.delay || 0);
+          window.setTimeout(() => {
+            entry.target.classList.add('is-visible');
+          }, delay);
+          obs.unobserve(entry.target);
+        });
+      },
+      {
+        threshold: 0.12,
+        rootMargin: '0px 0px -36px 0px',
+      }
+    );
+
+    elements.forEach((el) => observer.observe(el));
+  }
+
+  /**
+   * Client-side mailto inquiry composer for hello@thegohra.com.
+   */
+  function initInquiryForm() {
+    const form = document.getElementById('inquiry-form');
+    const feedback = document.getElementById('form-feedback');
+
+    if (!form || !feedback) return;
+
+    const showFeedback = (message, type) => {
+      feedback.textContent = message;
+      feedback.className = `form-feedback ${type === 'error' ? 'is-error' : 'is-success'}`;
+      feedback.hidden = false;
+    };
+
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+
+      const name = form.elements.name.value.trim();
+      const email = form.elements.email.value.trim();
+      const program = form.elements.program.value;
+      const region = form.elements.region.value;
+      const message = form.elements.message.value.trim();
+
+      if (!name || !email || !message) {
+        showFeedback('Please enter your name, email address, and message before submitting.', 'error');
+        return;
+      }
+
+      const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!emailPattern.test(email)) {
+        showFeedback('Please enter a valid email address.', 'error');
+        return;
+      }
+
+      const subject = `Gohra Academy Inquiry: ${program} (${region})`;
+      const bodyLines = [
+        `Name: ${name}`,
+        `Email: ${email}`,
+        `Program of Interest: ${program}`,
+        `Region: ${region}`,
+        '',
+        'Message:',
+        message,
+      ];
+
+      const mailtoUrl = `mailto:hello@thegohra.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(bodyLines.join('\n'))}`;
+
+      showFeedback(
+        'Opening your email app addressed to hello@thegohra.com. If it does not open automatically, email hello@thegohra.com directly.',
+        'success'
+      );
+
+      window.location.href = mailtoUrl;
+    });
+  }
+
+  /**
+   * Keep copyright year current.
+   */
+  function initFooterYear() {
+    const yearEl = document.getElementById('current-year');
+    if (yearEl) {
+      yearEl.textContent = String(new Date().getFullYear());
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', () => {
+    initNavigation();
+    initScrollSpy();
+    initHeroTrackTabs();
+    initEnrollmentFilter();
+    initScrollReveal();
+    initInquiryForm();
+    initFooterYear();
+  });
+})();
+  </script>
+</body>
+</html>
+
