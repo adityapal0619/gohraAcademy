@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>GOHRA ACADEMY | Microsoft Dynamics 365 Training – Learn. Practice. Grow.</title>
   <meta name="description" content="Gohra Academy, an educational initiative by Gohra Technologies, offers practical, industry-oriented Microsoft Dynamics 365 Finance & Operations Technical and Functional online training." />
-  <meta name="keywords" content="Gohra Academy, Gohra Technologies, Microsoft Dynamics 365 training, D365 Finance and Operations, D365 F&O Technical Training, D365 F&O Functional Training, X++ Programming, Chain of Command" />
+  <meta name="keywords" content="Gohra Academy, Gohra Technologies, Microsoft Dynamics 365 training, D365 Finance and Operations, D365 F&O Technical Training, D365 F&O Functional Training, MB-330, MB330, X++ Programming, Chain of Command" />
   <meta name="author" content="Gohra Academy – Gohra Technologies" />
   <meta name="theme-color" content="#0A192F" />
 
@@ -72,7 +72,7 @@
   --shadow-sm: 0 1px 3px rgba(10, 25, 47, 0.06), 0 1px 2px rgba(10, 25, 47, 0.04);
   --shadow-md: 0 10px 25px -5px rgba(10, 25, 47, 0.08), 0 4px 10px -4px rgba(10, 25, 47, 0.05);
   --shadow-lg: 0 20px 45px -12px rgba(10, 25, 47, 0.14);
-  --shadow-orange: 0 10px 24px -6px rgba(234, 88, 12, 0.4);
+  --shadow-orange: 0 8px 20px -6px rgba(234, 88, 12, 0.25);
 
   --transition-fast: 180ms cubic-bezier(0.22, 1, 0.36, 1);
   --transition-base: 280ms cubic-bezier(0.22, 1, 0.36, 1);
@@ -199,9 +199,9 @@ textarea {
   gap: 8px;
   padding: 6px 14px;
   border-radius: var(--radius-full);
-  background: var(--orange-50);
-  color: var(--orange-600);
-  border: 1px solid var(--orange-100);
+  background: var(--navy-50);
+  color: var(--navy-700);
+  border: 1px solid var(--navy-100);
   font-size: 0.8125rem;
   font-weight: 700;
   letter-spacing: 0.06em;
@@ -210,9 +210,9 @@ textarea {
 }
 
 .section-eyebrow-light {
-  background: rgba(249, 115, 22, 0.16);
-  color: #fdba74;
-  border-color: rgba(249, 115, 22, 0.35);
+  background: rgba(255, 255, 255, 0.1);
+  color: #cbd5e1;
+  border-color: rgba(255, 255, 255, 0.2);
 }
 
 .section-title {
@@ -357,8 +357,8 @@ textarea {
 }
 
 .top-bar-pill {
-  background: rgba(249, 115, 22, 0.18);
-  color: #fdba74;
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--slate-200);
   padding: 2px 10px;
   border-radius: var(--radius-full);
   font-weight: 600;
@@ -448,120 +448,11 @@ textarea {
   letter-spacing: 0.03em;
 }
 
-.desktop-nav .nav-list {
-  display: flex;
-  align-items: center;
-  gap: 24px;
-}
-
-.nav-link {
-  position: relative;
-  font-size: 0.925rem;
-  font-weight: 600;
-  color: var(--slate-700);
-  padding-block: 6px;
-  transition: color var(--transition-fast);
-}
-
-.nav-link::after {
-  content: '';
-  position: absolute;
-  left: 0;
-  bottom: 0;
-  width: 100%;
-  height: 2px;
-  background-color: var(--orange-500);
-  transform: scaleX(0);
-  transform-origin: left;
-  transition: transform var(--transition-fast);
-}
-
-.nav-link:hover,
-.nav-link.is-active {
-  color: var(--navy-900);
-}
-
-.nav-link:hover::after,
-.nav-link.is-active::after {
-  transform: scaleX(1);
-}
-
 .header-actions {
   display: flex;
   align-items: center;
   gap: 12px;
-}
-
-/* Mobile Menu Button */
-.mobile-menu-toggle {
-  display: none;
-  flex-direction: column;
-  justify-content: center;
-  gap: 5px;
-  width: 42px;
-  height: 42px;
-  padding: 8px;
-  border: 1px solid var(--slate-200);
-  border-radius: var(--radius-sm);
-  background: var(--white);
-  cursor: pointer;
-}
-
-.hamburger-line {
-  display: block;
-  width: 100%;
-  height: 2px;
-  background-color: var(--navy-900);
-  border-radius: 2px;
-  transition: transform var(--transition-fast), opacity var(--transition-fast);
-}
-
-.mobile-menu-toggle[aria-expanded="true"] .hamburger-line:nth-child(1) {
-  transform: translateY(7px) rotate(45deg);
-}
-
-.mobile-menu-toggle[aria-expanded="true"] .hamburger-line:nth-child(2) {
-  opacity: 0;
-}
-
-.mobile-menu-toggle[aria-expanded="true"] .hamburger-line:nth-child(3) {
-  transform: translateY(-7px) rotate(-45deg);
-}
-
-.mobile-nav-drawer {
-  background-color: var(--white);
-  border-top: 1px solid var(--slate-200);
-  box-shadow: var(--shadow-lg);
-}
-
-.mobile-nav-inner {
-  padding-block: 20px 24px;
-}
-
-.mobile-nav-list {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  margin-bottom: 18px;
-}
-
-.mobile-nav-link {
-  display: block;
-  padding: 10px 12px;
-  border-radius: var(--radius-sm);
-  font-weight: 600;
-  color: var(--navy-900);
-  transition: background-color var(--transition-fast), color var(--transition-fast);
-}
-
-.mobile-nav-link:hover {
-  background-color: var(--orange-50);
-  color: var(--orange-600);
-}
-
-.mobile-nav-actions {
-  display: grid;
-  gap: 10px;
+  flex-wrap: wrap;
 }
 
 /* ==========================================================================
@@ -594,9 +485,9 @@ textarea {
 }
 
 .hero-glow-orange {
-  width: 380px;
-  height: 380px;
-  background: rgba(249, 115, 22, 0.22);
+  width: 340px;
+  height: 340px;
+  background: rgba(249, 115, 22, 0.1);
   top: -120px;
   right: -60px;
 }
@@ -650,9 +541,9 @@ textarea {
 .hero-tagline-chip {
   padding: 6px 14px;
   border-radius: var(--radius-full);
-  background: rgba(234, 88, 12, 0.18);
-  border: 1px solid rgba(249, 115, 22, 0.45);
-  color: #fdba74;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  color: var(--white);
   font-size: 0.82rem;
   font-weight: 700;
   letter-spacing: 0.02em;
@@ -703,7 +594,7 @@ textarea {
 }
 
 .trust-item svg {
-  color: var(--orange-400);
+  color: #93c5fd;
   flex-shrink: 0;
 }
 
@@ -783,9 +674,9 @@ textarea {
 }
 
 .console-tab.is-active {
-  background: var(--orange-500);
-  border-color: var(--orange-500);
-  color: var(--white);
+  background: var(--white);
+  border-color: var(--white);
+  color: var(--navy-900);
 }
 
 .console-body {
@@ -798,8 +689,8 @@ textarea {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  color: #fdba74;
-  background: rgba(249, 115, 22, 0.16);
+  color: #93c5fd;
+  background: rgba(59, 130, 246, 0.18);
   padding: 4px 10px;
   border-radius: var(--radius-full);
   margin-bottom: 10px;
@@ -840,7 +731,7 @@ textarea {
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: var(--orange-400);
+  background: #60a5fa;
   flex-shrink: 0;
 }
 
@@ -896,7 +787,7 @@ textarea {
   flex-direction: column;
   background: var(--white);
   border: 1px solid var(--slate-200);
-  border-top: 4px solid var(--orange-500);
+  border-top: 3px solid var(--navy-700);
   border-radius: var(--radius-lg);
   padding: 34px;
   box-shadow: var(--shadow-md);
@@ -925,12 +816,12 @@ textarea {
   width: 54px;
   height: 54px;
   border-radius: var(--radius-md);
-  background: var(--orange-50);
-  color: var(--orange-500);
+  background: var(--navy-50);
+  color: var(--navy-800);
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  border: 1px solid var(--orange-100);
+  border: 1px solid var(--navy-100);
 }
 
 .course-icon-navy {
@@ -1029,8 +920,8 @@ textarea {
   width: 22px;
   height: 22px;
   border-radius: 50%;
-  background: var(--orange-100);
-  color: var(--orange-600);
+  background: var(--navy-100);
+  color: var(--navy-800);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -1067,7 +958,7 @@ textarea {
 
 .feature-card:hover {
   transform: translateY(-4px);
-  border-color: var(--orange-400);
+  border-color: var(--navy-600);
   box-shadow: var(--shadow-md);
 }
 
@@ -1076,7 +967,7 @@ textarea {
   height: 48px;
   border-radius: var(--radius-md);
   background: var(--navy-900);
-  color: var(--orange-400);
+  color: var(--white);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -1085,8 +976,8 @@ textarea {
 }
 
 .feature-card:hover .feature-icon {
-  background: var(--orange-500);
-  color: var(--white);
+  background: var(--navy-700);
+  color: var(--orange-400);
 }
 
 .feature-title {
@@ -1103,41 +994,80 @@ textarea {
 /* ==========================================================================
    Payment & Enrollment Section
    ========================================================================== */
-.enroll-controls {
+.is-hidden {
+  display: none !important;
+}
+
+.enroll-region-status {
   display: flex;
-  flex-wrap: wrap;
+  align-items: center;
   justify-content: center;
   gap: 10px;
-  margin-bottom: 36px;
-}
-
-.filter-chip {
-  padding: 9px 18px;
+  max-width: 560px;
+  margin: 0 auto 36px;
+  padding: 10px 18px;
   border-radius: var(--radius-full);
-  border: 1px solid rgba(255, 255, 255, 0.22);
-  background: rgba(255, 255, 255, 0.06);
-  color: var(--slate-200);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: var(--slate-100);
   font-size: 0.875rem;
   font-weight: 600;
-  cursor: pointer;
-  transition: all var(--transition-fast);
+  text-align: center;
 }
 
-.filter-chip:hover {
-  background: rgba(255, 255, 255, 0.14);
-  color: var(--white);
+.enroll-region-status .status-currency-tag {
+  padding: 2px 10px;
+  border-radius: var(--radius-full);
+  background: rgba(249, 115, 22, 0.22);
+  border: 1px solid rgba(249, 115, 22, 0.45);
+  color: #fed7aa;
+  font-weight: 700;
 }
 
-.filter-chip.is-active {
-  background: var(--orange-500);
-  border-color: var(--orange-500);
-  color: var(--white);
+.enroll-region-status.is-global .status-currency-tag {
+  background: rgba(59, 130, 246, 0.22);
+  border-color: rgba(96, 165, 250, 0.45);
+  color: #bfdbfe;
 }
 
 .enroll-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 22px;
+}
+
+.enroll-grid.is-two-col {
+  grid-template-columns: repeat(2, minmax(0, 420px));
+  justify-content: center;
+}
+
+.enroll-currency-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  margin-bottom: 16px;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.currency-symbol {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #fed7aa;
+}
+
+.enroll-card[data-region="global"] .currency-symbol {
+  color: #bfdbfe;
+}
+
+.currency-note {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--slate-300);
 }
 
 .enroll-card {
@@ -1242,7 +1172,7 @@ textarea {
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background: var(--orange-400);
+  background: #93c5fd;
 }
 
 .enroll-card-alt .enroll-highlights li::before {
@@ -1348,9 +1278,9 @@ textarea {
   font-family: var(--font-display);
   font-size: 0.875rem;
   font-weight: 800;
-  color: var(--orange-600);
-  background: var(--orange-50);
-  border: 1px solid var(--orange-100);
+  color: var(--navy-800);
+  background: var(--navy-50);
+  border: 1px solid var(--navy-100);
   width: 38px;
   height: 38px;
   border-radius: var(--radius-sm);
@@ -1420,7 +1350,7 @@ textarea {
 }
 
 .contact-info-card:hover {
-  border-color: var(--orange-400);
+  border-color: var(--navy-600);
   box-shadow: var(--shadow-sm);
 }
 
@@ -1428,7 +1358,7 @@ textarea {
   width: 48px;
   height: 48px;
   border-radius: var(--radius-md);
-  background: var(--orange-500);
+  background: var(--navy-900);
   color: var(--white);
   display: inline-flex;
   align-items: center;
@@ -1741,25 +1671,13 @@ textarea {
    Responsive Breakpoints
    ========================================================================== */
 @media (max-width: 1100px) {
-  .enroll-grid {
+  .enroll-grid,
+  .enroll-grid.is-two-col {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .desktop-nav .nav-list {
-    gap: 16px;
   }
 }
 
 @media (max-width: 960px) {
-  .desktop-nav,
-  .header-cta {
-    display: none;
-  }
-
-  .mobile-menu-toggle {
-    display: flex;
-  }
-
   .hero-grid,
   .courses-grid,
   .about-grid,
@@ -1789,6 +1707,11 @@ textarea {
     padding-block: 56px 68px;
   }
 
+  .header-cta {
+    padding: 8px 12px;
+    font-size: 0.78rem;
+  }
+
   .container {
     padding-inline: 18px;
   }
@@ -1805,6 +1728,7 @@ textarea {
   .curriculum-list,
   .features-grid,
   .enroll-grid,
+  .enroll-grid.is-two-col,
   .form-row,
   .footer-grid {
     grid-template-columns: 1fr;
@@ -1847,7 +1771,7 @@ textarea {
           },
           {
             "@type": "Course",
-            "name": "D365 Finance & Operations – Functional Training",
+            "name": "D365 Finance & Operations – Functional Training (MB-330)",
             "description": "Practical training covering D365 F&O Fundamentals, Finance Business Processes, Supply Chain Management Concepts, Functional Configuration, Business Scenarios, and Practical Learning."
           }
         ]
@@ -1885,10 +1809,10 @@ textarea {
     </div>
   </div>
 
-  <!-- Sticky Header & Navigation -->
+  <!-- Sticky Brand Header -->
   <header class="site-header" id="site-header">
     <div class="container header-inner">
-      <a href="#home" class="brand-lockup" aria-label="GOHRA ACADEMY Home">
+      <a href="https://www.thegohra.com/" target="_blank" rel="noopener noreferrer" class="brand-lockup" aria-label="Visit Gohra Technologies Main Website (opens in a new tab)">
         <img
           src="assets/gohra-logo.png"
           alt="Gohra Technologies Logo"
@@ -1903,51 +1827,9 @@ textarea {
         </span>
       </a>
 
-      <!-- Desktop Navigation -->
-      <nav class="desktop-nav" aria-label="Primary Navigation">
-        <ul class="nav-list">
-          <li><a href="#home" class="nav-link is-active">Home</a></li>
-          <li><a href="#courses" class="nav-link">Training Programs</a></li>
-          <li><a href="#why-us" class="nav-link">Why Gohra Academy</a></li>
-          <li><a href="#enroll" class="nav-link">Enrollment</a></li>
-          <li><a href="#about" class="nav-link">About Us</a></li>
-          <li><a href="#contact" class="nav-link">Contact</a></li>
-        </ul>
-      </nav>
-
       <div class="header-actions">
         <a href="#enroll" class="btn btn-primary btn-sm header-cta">Enroll Now</a>
-        <button
-          type="button"
-          class="mobile-menu-toggle"
-          id="mobile-menu-toggle"
-          aria-label="Toggle navigation menu"
-          aria-expanded="false"
-          aria-controls="mobile-nav-drawer"
-        >
-          <span class="hamburger-line"></span>
-          <span class="hamburger-line"></span>
-          <span class="hamburger-line"></span>
-        </button>
       </div>
-    </div>
-
-    <!-- Mobile Navigation Drawer -->
-    <div class="mobile-nav-drawer" id="mobile-nav-drawer" hidden>
-      <nav class="container mobile-nav-inner" aria-label="Mobile Navigation">
-        <ul class="mobile-nav-list">
-          <li><a href="#home" class="mobile-nav-link">Home</a></li>
-          <li><a href="#courses" class="mobile-nav-link">Training Programs</a></li>
-          <li><a href="#why-us" class="mobile-nav-link">Why Gohra Academy</a></li>
-          <li><a href="#enroll" class="mobile-nav-link">Enrollment</a></li>
-          <li><a href="#about" class="mobile-nav-link">About Us</a></li>
-          <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
-        </ul>
-        <div class="mobile-nav-actions">
-          <a href="#courses" class="btn btn-outline-navy btn-block">Explore Courses</a>
-          <a href="#enroll" class="btn btn-primary btn-block">Enroll Now</a>
-        </div>
-      </nav>
     </div>
   </header>
 
@@ -2064,8 +1946,8 @@ textarea {
 
               <div class="console-track-panel" data-panel="functional" hidden>
                 <div class="panel-header">
-                  <span class="panel-badge panel-badge-navy">Finance &amp; Supply Chain</span>
-                  <h2 class="panel-heading">D365 F&amp;O – Functional Training</h2>
+                  <span class="panel-badge panel-badge-navy">MB-330 · Finance &amp; Supply Chain</span>
+                  <h2 class="panel-heading">D365 F&amp;O – Functional Training (MB-330)</h2>
                 </div>
                 <ul class="panel-modules">
                   <li><span class="mod-dot"></span>D365 F&amp;O Fundamentals &amp; Navigation</li>
@@ -2201,11 +2083,12 @@ textarea {
               </div>
               <div class="course-meta-badges">
                 <span class="badge badge-navy">Functional Track</span>
+                <span class="badge badge-navy-soft">MB-330</span>
                 <span class="badge badge-orange-soft">Business &amp; Configuration</span>
               </div>
             </div>
 
-            <h3 class="course-title">D365 Finance &amp; Operations – Functional Training</h3>
+            <h3 class="course-title">D365 Finance &amp; Operations – Functional Training (MB-330)</h3>
             <p class="course-summary">
               Built for future functional consultants and business analysts aiming to configure Finance and Supply Chain processes for real enterprise operations.
             </p>
@@ -2371,25 +2254,26 @@ textarea {
           </p>
         </div>
 
-        <!-- Reusable Filter Controls -->
-        <div class="enroll-controls reveal" role="group" aria-label="Filter enrollment options by track or region">
-          <button type="button" class="filter-chip is-active" data-enroll-filter="all">All Options (4)</button>
-          <button type="button" class="filter-chip" data-enroll-filter="technical">Technical Track</button>
-          <button type="button" class="filter-chip" data-enroll-filter="functional">Functional Track</button>
-          <button type="button" class="filter-chip" data-enroll-filter="india">India</button>
-          <button type="button" class="filter-chip" data-enroll-filter="global">Global</button>
+        <!-- Detected Region & Currency Banner -->
+        <div class="enroll-region-status reveal" id="enroll-region-status" aria-live="polite">
+          <span>Detected Region</span>
+          <span class="status-currency-tag" id="enroll-currency-tag">INR (₹)</span>
         </div>
 
-        <div class="enroll-grid" id="enroll-grid">
+        <div class="enroll-grid is-two-col" id="enroll-grid">
           <!-- Option 1: Technical - India -->
           <article class="enroll-card reveal" data-track="technical" data-region="india">
             <div class="enroll-card-header">
               <span class="enroll-track-label">Technical Training</span>
-              <span class="enroll-region-pill enroll-region-india">India</span>
+              <span class="enroll-region-pill enroll-region-india">India · INR (₹)</span>
             </div>
             <h3 class="enroll-title">Technical – India</h3>
+            <div class="enroll-currency-box">
+              <span class="currency-symbol">INR (₹)</span>
+              <span class="currency-note">India Pricing via Razorpay</span>
+            </div>
             <p class="enroll-desc">
-              D365 Finance &amp; Operations Technical Training enrollment for learners residing in India.
+              D365 Finance &amp; Operations Technical Training enrollment for learners in India.
             </p>
             <ul class="enroll-highlights">
               <li>X++ Programming &amp; F&amp;O Development</li>
@@ -2402,9 +2286,9 @@ textarea {
                 target="_blank"
                 rel="noopener noreferrer"
                 class="btn btn-primary btn-block enroll-btn"
-                aria-label="Enroll in Technical – India via Razorpay (opens in a new tab)"
+                aria-label="Enroll in Technical – India in INR via Razorpay (opens in a new tab)"
               >
-                <span>Enroll Now (India)</span>
+                <span>Enroll Now – INR (₹)</span>
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
                   <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
                   <polyline points="15 3 21 3 21 9" />
@@ -2418,11 +2302,15 @@ textarea {
           <article class="enroll-card reveal" data-delay="80" data-track="technical" data-region="global">
             <div class="enroll-card-header">
               <span class="enroll-track-label">Technical Training</span>
-              <span class="enroll-region-pill enroll-region-global">Global</span>
+              <span class="enroll-region-pill enroll-region-global">Global · USD ($)</span>
             </div>
             <h3 class="enroll-title">Technical – Global</h3>
+            <div class="enroll-currency-box">
+              <span class="currency-symbol">USD ($)</span>
+              <span class="currency-note">Dollar Pricing via Razorpay</span>
+            </div>
             <p class="enroll-desc">
-              D365 Finance &amp; Operations Technical Training enrollment for international learners worldwide.
+              D365 Finance &amp; Operations Technical Training enrollment for international learners outside India.
             </p>
             <ul class="enroll-highlights">
               <li>X++ Programming &amp; F&amp;O Development</li>
@@ -2435,9 +2323,9 @@ textarea {
                 target="_blank"
                 rel="noopener noreferrer"
                 class="btn btn-primary btn-block enroll-btn"
-                aria-label="Enroll in Technical – Global via Razorpay (opens in a new tab)"
+                aria-label="Enroll in Technical – Global in USD via Razorpay (opens in a new tab)"
               >
-                <span>Enroll Now (Global)</span>
+                <span>Enroll Now – USD ($)</span>
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
                   <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
                   <polyline points="15 3 21 3 21 9" />
@@ -2450,12 +2338,16 @@ textarea {
           <!-- Option 3: Functional - India -->
           <article class="enroll-card enroll-card-alt reveal" data-delay="160" data-track="functional" data-region="india">
             <div class="enroll-card-header">
-              <span class="enroll-track-label enroll-track-functional">Functional Training</span>
-              <span class="enroll-region-pill enroll-region-india">India</span>
+              <span class="enroll-track-label enroll-track-functional">Functional Training · MB-330</span>
+              <span class="enroll-region-pill enroll-region-india">India · INR (₹)</span>
             </div>
             <h3 class="enroll-title">Functional – India</h3>
+            <div class="enroll-currency-box">
+              <span class="currency-symbol">INR (₹)</span>
+              <span class="currency-note">India Pricing via Razorpay</span>
+            </div>
             <p class="enroll-desc">
-              D365 Finance &amp; Operations Functional Training enrollment for learners residing in India.
+              D365 Finance &amp; Operations Functional Training enrollment for learners in India.
             </p>
             <ul class="enroll-highlights">
               <li>D365 F&amp;O Fundamentals &amp; Config</li>
@@ -2468,9 +2360,9 @@ textarea {
                 target="_blank"
                 rel="noopener noreferrer"
                 class="btn btn-white btn-block enroll-btn"
-                aria-label="Enroll in Functional – India via Razorpay (opens in a new tab)"
+                aria-label="Enroll in Functional – India in INR via Razorpay (opens in a new tab)"
               >
-                <span>Enroll Now (India)</span>
+                <span>Enroll Now – INR (₹)</span>
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
                   <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
                   <polyline points="15 3 21 3 21 9" />
@@ -2483,12 +2375,16 @@ textarea {
           <!-- Option 4: Functional - Global -->
           <article class="enroll-card enroll-card-alt reveal" data-delay="240" data-track="functional" data-region="global">
             <div class="enroll-card-header">
-              <span class="enroll-track-label enroll-track-functional">Functional Training</span>
-              <span class="enroll-region-pill enroll-region-global">Global</span>
+              <span class="enroll-track-label enroll-track-functional">Functional Training · MB-330</span>
+              <span class="enroll-region-pill enroll-region-global">Global · USD ($)</span>
             </div>
             <h3 class="enroll-title">Functional – Global</h3>
+            <div class="enroll-currency-box">
+              <span class="currency-symbol">USD ($)</span>
+              <span class="currency-note">Dollar Pricing via Razorpay</span>
+            </div>
             <p class="enroll-desc">
-              D365 Finance &amp; Operations Functional Training enrollment for international learners worldwide.
+              D365 Finance &amp; Operations Functional Training enrollment for international learners outside India.
             </p>
             <ul class="enroll-highlights">
               <li>D365 F&amp;O Fundamentals &amp; Config</li>
@@ -2501,9 +2397,9 @@ textarea {
                 target="_blank"
                 rel="noopener noreferrer"
                 class="btn btn-white btn-block enroll-btn"
-                aria-label="Enroll in Functional – Global via Razorpay (opens in a new tab)"
+                aria-label="Enroll in Functional – Global in USD via Razorpay (opens in a new tab)"
               >
-                <span>Enroll Now (Global)</span>
+                <span>Enroll Now – USD ($)</span>
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
                   <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
                   <polyline points="15 3 21 3 21 9" />
@@ -2529,14 +2425,16 @@ textarea {
       <div class="container about-grid">
         <div class="about-brand-panel reveal">
           <div class="about-logo-card">
-            <img
-              src="assets/gohra-logo.png"
-              alt="Gohra Technologies Official Logo"
-              class="about-logo-img"
-              width="210"
-              height="62"
-              loading="lazy"
-            />
+            <a href="https://www.thegohra.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Gohra Technologies Main Website (opens in a new tab)">
+              <img
+                src="assets/gohra-logo.png"
+                alt="Gohra Technologies Official Logo"
+                class="about-logo-img"
+                width="210"
+                height="62"
+                loading="lazy"
+              />
+            </a>
             <div class="about-logo-caption">
               <span class="about-academy-tag">GOHRA ACADEMY</span>
               <span class="about-tagline">Learn. Practice. Grow.</span>
@@ -2579,14 +2477,6 @@ textarea {
           </p>
 
           <div class="about-actions">
-            <a href="https://www.thegohra.com/" target="_blank" rel="noopener noreferrer" class="btn btn-navy">
-              <span>Visit Gohra Technologies</span>
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
-                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
-                <polyline points="15 3 21 3 21 9" />
-                <line x1="10" y1="14" x2="21" y2="3" />
-              </svg>
-            </a>
             <a href="#courses" class="btn btn-outline-navy">Explore Curriculum</a>
           </div>
         </div>
@@ -2618,23 +2508,6 @@ textarea {
                 <h3 class="contact-card-label">Email Us</h3>
                 <a href="mailto:hello@thegohra.com" class="contact-card-value">hello@thegohra.com</a>
                 <p class="contact-card-hint">Direct inquiries for training programs &amp; enrollment support.</p>
-              </div>
-            </div>
-
-            <div class="contact-info-card">
-              <div class="contact-icon-wrap contact-icon-navy" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <circle cx="12" cy="12" r="10" />
-                  <line x1="2" y1="12" x2="22" y2="12" />
-                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
-                </svg>
-              </div>
-              <div>
-                <h3 class="contact-card-label">Parent Company Website</h3>
-                <a href="https://www.thegohra.com/" target="_blank" rel="noopener noreferrer" class="contact-card-value">
-                  https://www.thegohra.com/
-                </a>
-                <p class="contact-card-hint">Explore Gohra Technologies &amp; our Microsoft Dynamics 365 services.</p>
               </div>
             </div>
 
@@ -2688,7 +2561,7 @@ textarea {
                   <label for="inq-program">Program of Interest</label>
                   <select id="inq-program" name="program">
                     <option value="D365 F&O Technical Training">D365 F&amp;O – Technical Training</option>
-                    <option value="D365 F&O Functional Training">D365 F&amp;O – Functional Training</option>
+                    <option value="D365 F&O Functional Training (MB-330)">D365 F&amp;O – Functional Training (MB-330)</option>
                     <option value="Both Technical & Functional">Both Technical &amp; Functional</option>
                     <option value="General Inquiry">General Inquiry</option>
                   </select>
@@ -2727,7 +2600,7 @@ textarea {
   <footer class="site-footer">
     <div class="container footer-grid">
       <div class="footer-brand-col">
-        <div class="footer-logo-badge">
+        <a href="https://www.thegohra.com/" target="_blank" rel="noopener noreferrer" class="footer-logo-badge" aria-label="Visit Gohra Technologies Main Website (opens in a new tab)">
           <img
             src="assets/gohra-logo.png"
             alt="Gohra Technologies Logo"
@@ -2736,7 +2609,7 @@ textarea {
             height="38"
             loading="lazy"
           />
-        </div>
+        </a>
         <p class="footer-brand-title">GOHRA ACADEMY</p>
         <p class="footer-tagline">Learn. Practice. Grow.</p>
         <p class="footer-about">
@@ -2758,11 +2631,11 @@ textarea {
 
       <div>
         <h3 class="footer-heading">Enrollment Links</h3>
-        <ul class="footer-links">
-          <li><a href="https://rzp.io/rzp/DynamicsIndia" target="_blank" rel="noopener noreferrer">Technical – India</a></li>
-          <li><a href="https://rzp.io/rzp/dynamicsglobal" target="_blank" rel="noopener noreferrer">Technical – Global</a></li>
-          <li><a href="https://rzp.io/rzp/functionalIndia" target="_blank" rel="noopener noreferrer">Functional – India</a></li>
-          <li><a href="https://rzp.io/rzp/functionalglobal" target="_blank" rel="noopener noreferrer">Functional – Global</a></li>
+        <ul class="footer-links" id="footer-enroll-links">
+          <li data-region="india"><a href="https://rzp.io/rzp/DynamicsIndia" target="_blank" rel="noopener noreferrer">Technical – India</a></li>
+          <li data-region="global"><a href="https://rzp.io/rzp/dynamicsglobal" target="_blank" rel="noopener noreferrer">Technical – Global</a></li>
+          <li data-region="india"><a href="https://rzp.io/rzp/functionalIndia" target="_blank" rel="noopener noreferrer">Functional – India</a></li>
+          <li data-region="global"><a href="https://rzp.io/rzp/functionalglobal" target="_blank" rel="noopener noreferrer">Functional – Global</a></li>
         </ul>
       </div>
 
@@ -2813,56 +2686,11 @@ textarea {
   'use strict';
 
   /**
-   * Initialize sticky header shadow and responsive mobile navigation drawer.
+   * Initialize sticky header scroll state.
    */
-  function initNavigation() {
+  function initHeaderScroll() {
     const header = document.getElementById('site-header');
-    const toggleBtn = document.getElementById('mobile-menu-toggle');
-    const drawer = document.getElementById('mobile-nav-drawer');
-
-    if (!header || !toggleBtn || !drawer) return;
-
-    const closeDrawer = () => {
-      toggleBtn.setAttribute('aria-expanded', 'false');
-      drawer.hidden = true;
-    };
-
-    const openDrawer = () => {
-      toggleBtn.setAttribute('aria-expanded', 'true');
-      drawer.hidden = false;
-    };
-
-    toggleBtn.addEventListener('click', () => {
-      const isExpanded = toggleBtn.getAttribute('aria-expanded') === 'true';
-      if (isExpanded) {
-        closeDrawer();
-      } else {
-        openDrawer();
-      }
-    });
-
-    drawer.querySelectorAll('a').forEach((link) => {
-      link.addEventListener('click', closeDrawer);
-    });
-
-    document.addEventListener('keydown', (event) => {
-      if (event.key === 'Escape' && !drawer.hidden) {
-        closeDrawer();
-        toggleBtn.focus();
-      }
-    });
-
-    document.addEventListener('click', (event) => {
-      if (!drawer.hidden && !header.contains(event.target)) {
-        closeDrawer();
-      }
-    });
-
-    window.addEventListener('resize', () => {
-      if (window.innerWidth > 960 && !drawer.hidden) {
-        closeDrawer();
-      }
-    });
+    if (!header) return;
 
     const handleScroll = () => {
       header.classList.toggle('is-scrolled', window.scrollY > 12);
@@ -2870,46 +2698,6 @@ textarea {
 
     handleScroll();
     window.addEventListener('scroll', handleScroll, { passive: true });
-  }
-
-  /**
-   * Highlight active desktop navigation link based on visible section.
-   */
-  function initScrollSpy() {
-    const navLinks = Array.from(document.querySelectorAll('.desktop-nav .nav-link'));
-    const sections = navLinks
-      .map((link) => {
-        const id = link.getAttribute('href');
-        return id && id.startsWith('#') ? document.querySelector(id) : null;
-      })
-      .filter(Boolean);
-
-    if (!navLinks.length || !sections.length || !('IntersectionObserver' in window)) return;
-
-    const setActiveLink = (sectionId) => {
-      navLinks.forEach((link) => {
-        const matches = link.getAttribute('href') === `#${sectionId}`;
-        link.classList.toggle('is-active', matches);
-      });
-    };
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const visible = entries
-          .filter((entry) => entry.isIntersecting)
-          .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
-
-        if (visible.length > 0) {
-          setActiveLink(visible[0].target.id);
-        }
-      },
-      {
-        rootMargin: '-25% 0px -55% 0px',
-        threshold: [0.15, 0.4, 0.65],
-      }
-    );
-
-    sections.forEach((section) => observer.observe(section));
   }
 
   /**
@@ -2943,46 +2731,105 @@ textarea {
   }
 
   /**
-   * Filter enrollment cards by track or region and link course CTAs directly.
+   * Detect visitor region strictly:
+   * - In India: show ONLY India (INR ₹) options and hide Global options.
+   * - Outside India: show ONLY Global (USD $) options and hide India options.
    */
-  function initEnrollmentFilter() {
-    const filterButtons = Array.from(document.querySelectorAll('[data-enroll-filter]'));
+  function detectInitialRegion() {
+    try {
+      const params = new URLSearchParams(window.location.search);
+      const queryRegion = (params.get('region') || '').toLowerCase();
+      if (queryRegion === 'india' || queryRegion === 'global') {
+        return { region: queryRegion, forced: true };
+      }
+
+      const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+      if (tz === 'Asia/Kolkata' || tz === 'Asia/Calcutta') {
+        return { region: 'india', forced: false };
+      }
+      const langs = Array.isArray(navigator.languages) ? navigator.languages : [navigator.language || ''];
+      if (langs.some((lang) => /[-_]IN$/i.test(String(lang)))) {
+        return { region: 'india', forced: false };
+      }
+    } catch (_) {
+      // Fall back to global if timezone/locale inspection fails.
+    }
+    return { region: 'global', forced: false };
+  }
+
+  function initRegionPricing() {
+    const enrollGrid = document.getElementById('enroll-grid');
+    const statusBanner = document.getElementById('enroll-region-status');
     const enrollCards = Array.from(document.querySelectorAll('#enroll-grid .enroll-card'));
+    const footerEnrollItems = Array.from(document.querySelectorAll('#footer-enroll-links [data-region]'));
     const trackJumpButtons = Array.from(document.querySelectorAll('[data-select-track]'));
+    const inquiryRegionSelect = document.getElementById('inq-region');
 
-    if (!filterButtons.length || !enrollCards.length) return;
+    if (!enrollGrid || !enrollCards.length) return;
 
-    const applyFilter = (filterValue, highlightMatch = false) => {
-      filterButtons.forEach((btn) => {
-        btn.classList.toggle('is-active', btn.dataset.enrollFilter === filterValue);
-      });
+    const initial = detectInitialRegion();
+    let activeRegion = initial.region;
 
-      enrollCards.forEach((card) => {
-        const track = card.dataset.track;
-        const region = card.dataset.region;
-        const matches =
-          filterValue === 'all' || track === filterValue || region === filterValue;
-
-        card.classList.toggle('is-hidden', !matches);
-        card.classList.remove('is-highlighted');
-
-        if (matches && highlightMatch && filterValue !== 'all') {
-          card.classList.add('is-highlighted');
-        }
-      });
+    const updateStatusBanner = (regionValue) => {
+      if (!statusBanner) return;
+      if (regionValue === 'india') {
+        statusBanner.classList.remove('is-global');
+        statusBanner.innerHTML = '<span>Region: India</span><span class="status-currency-tag">INR (₹)</span>';
+      } else {
+        statusBanner.classList.add('is-global');
+        statusBanner.innerHTML = '<span>Region: International</span><span class="status-currency-tag">USD ($)</span>';
+      }
     };
 
-    filterButtons.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        applyFilter(btn.dataset.enrollFilter, false);
+    const applyRegion = (regionValue, highlightTrack = null) => {
+      activeRegion = regionValue === 'india' ? 'india' : 'global';
+
+      if (inquiryRegionSelect) {
+        inquiryRegionSelect.value = activeRegion === 'india' ? 'India' : 'Global';
+      }
+
+      enrollCards.forEach((card) => {
+        const matches = card.dataset.region === activeRegion;
+        const track = card.dataset.track;
+        card.classList.toggle('is-hidden', !matches);
+        card.classList.toggle('is-highlighted', Boolean(matches && highlightTrack && track === highlightTrack));
       });
-    });
+
+      footerEnrollItems.forEach((item) => {
+        item.classList.toggle('is-hidden', item.dataset.region !== activeRegion);
+      });
+
+      enrollGrid.classList.add('is-two-col');
+      updateStatusBanner(activeRegion);
+    };
+
+    applyRegion(activeRegion);
+
+    // Refine region via Geo-IP when online unless explicitly overridden via URL query (?region=).
+    if (!initial.forced && typeof fetch === 'function') {
+      const controller = typeof AbortController === 'function' ? new AbortController() : null;
+      const timer = controller ? window.setTimeout(() => controller.abort(), 2200) : null;
+
+      fetch('https://api.country.is/', controller ? { signal: controller.signal } : undefined)
+        .then((res) => (res.ok ? res.json() : null))
+        .then((data) => {
+          if (!data || !data.country) return;
+          const geoRegion = String(data.country).toUpperCase() === 'IN' ? 'india' : 'global';
+          if (geoRegion !== activeRegion) {
+            applyRegion(geoRegion);
+          }
+        })
+        .catch(() => {})
+        .finally(() => {
+          if (timer) window.clearTimeout(timer);
+        });
+    }
 
     trackJumpButtons.forEach((btn) => {
       btn.addEventListener('click', () => {
         const track = btn.dataset.selectTrack;
         if (track) {
-          applyFilter(track, true);
+          applyRegion(activeRegion, track);
         }
       });
     });
@@ -3089,10 +2936,9 @@ textarea {
   }
 
   document.addEventListener('DOMContentLoaded', () => {
-    initNavigation();
-    initScrollSpy();
+    initHeaderScroll();
     initHeroTrackTabs();
-    initEnrollmentFilter();
+    initRegionPricing();
     initScrollReveal();
     initInquiryForm();
     initFooterYear();
